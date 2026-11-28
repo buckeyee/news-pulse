@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "title": "Half a dozen Trump officials now live on military bases",
+      "url": "https://www.perplexity.ai/page/half-a-dozen-trump-officials-n-d5MNa8BNTkSmf4p8jgcDmQ",
+      "description": "Treasury Secretary Scott Bessent is the latest to move after threats, and the Pentagon must now report to Congress on their housing costs.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-11-28T02:24:30Z",
+      "sourceCount": "88 sources"
+    },
+    {
       "title": "Putin pushes AI expansion as sanctions squeeze chip access",
       "url": "https://www.perplexity.ai/page/putin-pushes-ai-expansion-as-s-SUMhvToSQaCuNxgC4PR2Ow",
       "description": "At Moscow's AI Journey conference Nov. 26, Putin called for updating the national AI strategy through 2036 and backing sovereign models.",
@@ -8,15 +17,6 @@
       "topic": "top",
       "pubDate": "2026-11-28T00:58:28Z",
       "sourceCount": "66 sources"
-    },
-    {
-      "title": "Outages ease after Thanksgiving storm batters East Coast",
-      "url": "https://www.perplexity.ai/page/outages-ease-after-thanksgivin-g9z04yFxQdWuybuWNiscuA",
-      "description": "Outages dropped from over 900,000 Thursday to about 360,000 Friday evening, with coastal flood warnings still posted from New Jersey to Virginia.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T23:31:05Z",
-      "sourceCount": "57 sources"
     },
     {
       "title": "US military says it disabled ship running Iran blockade",
@@ -46,6 +46,15 @@
       "sourceCount": "47 sources"
     },
     {
+      "title": "Trump says NATO allies now assisting US war on Iran",
+      "url": "https://www.perplexity.ai/page/trump-says-nato-allies-now-ass-_riwXBy2RIigA9.zo7IiCQ",
+      "description": "Trump offered no details on allied involvement, speaking a day after meeting NATO chief Mark Rutte at Mar-a-Lago in Florida.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-11-27T23:44:48Z",
+      "sourceCount": "93 sources"
+    },
+    {
       "title": "Iran says tanker exploded after hitting mine in Hormuz",
       "url": "https://www.perplexity.ai/page/iran-says-tanker-exploded-afte-5WUQ_0yySQeuEFJq0OR9yA",
       "description": "Iran's Revolutionary Guards said a second tanker turned back. Independent maritime agencies have not confirmed Friday's reported blast.",
@@ -53,15 +62,6 @@
       "topic": "top",
       "pubDate": "2026-11-27T17:44:01Z",
       "sourceCount": "60 sources"
-    },
-    {
-      "title": "AI shopping agents face Black Friday test as trust lags",
-      "url": "https://www.perplexity.ai/page/ai-shopping-agents-face-black-NO38wxasRuS.v6jQ0KQrFQ",
-      "description": "More shoppers are using AI to hunt for deals, but benchmark tests and polls show most are still wary of letting bots pay.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T15:01:58Z",
-      "sourceCount": "55 sources"
     },
     {
       "title": "Hackers breach US Air Force Cloud One platform",
@@ -188,15 +188,6 @@
       "topic": "top",
       "pubDate": "2026-11-25T23:19:24Z",
       "sourceCount": "23 sources"
-    },
-    {
-      "title": "Storm pushes 100th Macy's parade to Saturday, a first",
-      "url": "https://www.perplexity.ai/page/storm-pushes-100th-macy-s-para-S3aQOXspTnCYC3z2yMCZCw",
-      "description": "Forecast gusts near 60 mph on Thanksgiving Day exceed balloon safety limits. NBC will air the 2025 parade Thursday instead.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T22:19:19Z",
-      "sourceCount": "41 sources"
     },
     {
       "title": "Judge upholds Mamdani's rent freeze, tosses landlord suit",
@@ -1349,11 +1340,29 @@
       "topic": "top",
       "pubDate": "2026-11-16T20:26:19Z",
       "sourceCount": "20 sources"
+    },
+    {
+      "title": "Democratic senators order Musk to preserve Starlink records",
+      "url": "https://www.perplexity.ai/page/democratic-senators-order-musk-F6hVwlsNTiyL6ZDqmwQDHg",
+      "description": "The demand comes as Zelensky says Starshield speed caps have returned over occupied territory, a claim SpaceX denies.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-11-13T23:59:45Z",
+      "sourceCount": "23 sources"
     }
   ],
-  "cached_at": "2026-11-28T01:28:53Z",
+  "cached_at": "2026-11-28T17:41:54Z",
   "topics": {
     "top": [
+      {
+        "title": "Half a dozen Trump officials now live on military bases",
+        "url": "https://www.perplexity.ai/page/half-a-dozen-trump-officials-n-d5MNa8BNTkSmf4p8jgcDmQ",
+        "description": "Treasury Secretary Scott Bessent is the latest to move after threats, and the Pentagon must now report to Congress on their housing costs.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-11-28T02:24:30Z",
+        "sourceCount": "88 sources"
+      },
       {
         "title": "Putin pushes AI expansion as sanctions squeeze chip access",
         "url": "https://www.perplexity.ai/page/putin-pushes-ai-expansion-as-s-SUMhvToSQaCuNxgC4PR2Ow",
@@ -1362,15 +1371,6 @@
         "topic": "top",
         "pubDate": "2026-11-28T00:58:28Z",
         "sourceCount": "66 sources"
-      },
-      {
-        "title": "Outages ease after Thanksgiving storm batters East Coast",
-        "url": "https://www.perplexity.ai/page/outages-ease-after-thanksgivin-g9z04yFxQdWuybuWNiscuA",
-        "description": "Outages dropped from over 900,000 Thursday to about 360,000 Friday evening, with coastal flood warnings still posted from New Jersey to Virginia.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T23:31:05Z",
-        "sourceCount": "57 sources"
       },
       {
         "title": "US military says it disabled ship running Iran blockade",
@@ -1400,6 +1400,15 @@
         "sourceCount": "47 sources"
       },
       {
+        "title": "Trump says NATO allies now assisting US war on Iran",
+        "url": "https://www.perplexity.ai/page/trump-says-nato-allies-now-ass-_riwXBy2RIigA9.zo7IiCQ",
+        "description": "Trump offered no details on allied involvement, speaking a day after meeting NATO chief Mark Rutte at Mar-a-Lago in Florida.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-11-27T23:44:48Z",
+        "sourceCount": "93 sources"
+      },
+      {
         "title": "Iran says tanker exploded after hitting mine in Hormuz",
         "url": "https://www.perplexity.ai/page/iran-says-tanker-exploded-afte-5WUQ_0yySQeuEFJq0OR9yA",
         "description": "Iran's Revolutionary Guards said a second tanker turned back. Independent maritime agencies have not confirmed Friday's reported blast.",
@@ -1407,15 +1416,6 @@
         "topic": "top",
         "pubDate": "2026-11-27T17:44:01Z",
         "sourceCount": "60 sources"
-      },
-      {
-        "title": "AI shopping agents face Black Friday test as trust lags",
-        "url": "https://www.perplexity.ai/page/ai-shopping-agents-face-black-NO38wxasRuS.v6jQ0KQrFQ",
-        "description": "More shoppers are using AI to hunt for deals, but benchmark tests and polls show most are still wary of letting bots pay.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T15:01:58Z",
-        "sourceCount": "55 sources"
       },
       {
         "title": "Hackers breach US Air Force Cloud One platform",
@@ -1542,15 +1542,6 @@
         "topic": "top",
         "pubDate": "2026-11-25T23:19:24Z",
         "sourceCount": "23 sources"
-      },
-      {
-        "title": "Storm pushes 100th Macy's parade to Saturday, a first",
-        "url": "https://www.perplexity.ai/page/storm-pushes-100th-macy-s-para-S3aQOXspTnCYC3z2yMCZCw",
-        "description": "Forecast gusts near 60 mph on Thanksgiving Day exceed balloon safety limits. NBC will air the 2025 parade Thursday instead.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T22:19:19Z",
-        "sourceCount": "41 sources"
       },
       {
         "title": "Judge upholds Mamdani's rent freeze, tosses landlord suit",
@@ -2703,6 +2694,15 @@
         "topic": "top",
         "pubDate": "2026-11-16T20:26:19Z",
         "sourceCount": "20 sources"
+      },
+      {
+        "title": "Democratic senators order Musk to preserve Starlink records",
+        "url": "https://www.perplexity.ai/page/democratic-senators-order-musk-F6hVwlsNTiyL6ZDqmwQDHg",
+        "description": "The demand comes as Zelensky says Starshield speed caps have returned over occupied territory, a claim SpaceX denies.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-11-13T23:59:45Z",
+        "sourceCount": "23 sources"
       }
     ],
     "tech": [],
