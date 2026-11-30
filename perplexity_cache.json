@@ -1,6 +1,33 @@
 {
   "stories": [
     {
+      "title": "Pentagon disputes report Iran used Starlink against US",
+      "url": "https://www.perplexity.ai/page/pentagon-disputes-report-iran-xozOLU.3TJ2R0riPEgMSJw",
+      "description": "Defense officials say they have no record of the Central Command briefing that The Washington Post says described Iran using Musk's satellite internet.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-11-29T17:14:25Z",
+      "sourceCount": "80 sources"
+    },
+    {
+      "title": "NYT probe links gold boom to disease outbreaks at mines",
+      "url": "https://www.perplexity.ai/page/times-probe-links-gold-boom-to-OdcfMQsrRwKQLWV6WBugTw",
+      "description": "Informal mines that multiplied as gold prices soared are spreading tuberculosis, Ebola and malaria across three continents, the yearlong investigation found.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-11-29T15:19:01Z",
+      "sourceCount": "72 sources"
+    },
+    {
+      "title": "Trump ally Bannon warns of GOP 'civil war' after midterms",
+      "url": "https://www.perplexity.ai/page/trump-ally-bannon-warns-of-gop-7YMPLMT4TrGstx704kct1w",
+      "description": "Trump is pushing new tariffs even though Republicans lost Congress, while former allies like Elon Musk and Tucker Carlson break ranks.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-11-29T14:09:14Z",
+      "sourceCount": "41 sources"
+    },
+    {
       "title": "Explosion near Afghan school in Kunar kills 10 and injures 110",
       "url": "https://www.perplexity.ai/page/blast-near-kunar-school-kills-4vRPxSzOTUCSb2LbHxwnuA",
       "description": "Taliban officials blamed negligence at a neighboring house storing mining dynamite; most victims were students, and officials warned the toll could rise.",
@@ -10,24 +37,6 @@
       "sourceCount": "52 sources"
     },
     {
-      "title": "DSA leader open to working with Trump on Medicare for All",
-      "url": "https://www.perplexity.ai/page/dsa-leader-open-to-working-wit-Zz.hKZK_RGuNnjYXSK0oQQ",
-      "description": "Co-chair Ashik Siddique told Fox News universal coverage should \"transcend party lines\" as Democrats prepare to take control of Congress in January.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T23:50:12Z",
-      "sourceCount": "55 sources"
-    },
-    {
-      "title": "Iran used Musk's Starlink in attacks on U.S.",
-      "url": "https://www.perplexity.ai/page/iran-used-musk-s-starlink-in-a-bFFzTHzFSRqQo7mO2ZuMkg",
-      "description": "Citing four sources, The Washington Post says Iran relied on SpaceX's satellite internet after U.S. strikes degraded its communications in March.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T23:19:39Z",
-      "sourceCount": "43 sources"
-    },
-    {
       "title": "Tirana protest clashes leave 48 injured on Independence Day",
       "url": "https://www.perplexity.ai/page/tirana-protest-clashes-leave-4-ZbYGkFEUSJevp3Sobk7WKg",
       "description": "Police fired tear gas and water cannon as student-led demonstrators demanding Prime Minister Edi Rama's resignation hurled petrol bombs at government buildings.",
@@ -35,6 +44,15 @@
       "topic": "top",
       "pubDate": "2026-11-28T22:00:34Z",
       "sourceCount": "50 sources"
+    },
+    {
+      "title": "DSA leader open to working with Trump on Medicare for All",
+      "url": "https://www.perplexity.ai/page/dsa-leader-open-to-working-wit-Zz.hKZK_RGuNnjYXSK0oQQ",
+      "description": "Co-chair Ashik Siddique told Fox News universal coverage should \"transcend party lines\" as Democrats prepare to take control of Congress in January.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-11-28T23:50:12Z",
+      "sourceCount": "55 sources"
     },
     {
       "title": "Taiwan voters back ending nuclear-free homeland policy",
@@ -1331,29 +1349,38 @@
       "topic": "top",
       "pubDate": "2026-11-19T12:34:59Z",
       "sourceCount": "28 sources"
-    },
-    {
-      "title": "Zelensky urges Musk, US to lift Starshield speed caps",
-      "url": "https://www.perplexity.ai/page/zelensky-urges-musk-us-to-lift-WZtP4gEZQ6.7m3pFE7AyEQ",
-      "description": "Zelensky says the caps let Russia's jet-powered Shahed drones evade interceptors and hit energy substations as winter approaches.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-15T22:02:19Z",
-      "sourceCount": "35 sources"
-    },
-    {
-      "title": "NTSB recovers tanker data recorder in New Orleans crash",
-      "url": "https://www.perplexity.ai/page/ntsb-recovers-tanker-data-reco-r16rCT5CQHSs79dZSlOqjQ",
-      "description": "The device logs speed, course and bridge audio from the Atlantic Asphalt, which struck and sank a docked paddle-wheeler Friday.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-15T21:22:59Z",
-      "sourceCount": "11 sources"
     }
   ],
-  "cached_at": "2026-11-29T12:37:15Z",
+  "cached_at": "2026-11-30T12:15:26Z",
   "topics": {
     "top": [
+      {
+        "title": "Pentagon disputes report Iran used Starlink against US",
+        "url": "https://www.perplexity.ai/page/pentagon-disputes-report-iran-xozOLU.3TJ2R0riPEgMSJw",
+        "description": "Defense officials say they have no record of the Central Command briefing that The Washington Post says described Iran using Musk's satellite internet.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-11-29T17:14:25Z",
+        "sourceCount": "80 sources"
+      },
+      {
+        "title": "NYT probe links gold boom to disease outbreaks at mines",
+        "url": "https://www.perplexity.ai/page/times-probe-links-gold-boom-to-OdcfMQsrRwKQLWV6WBugTw",
+        "description": "Informal mines that multiplied as gold prices soared are spreading tuberculosis, Ebola and malaria across three continents, the yearlong investigation found.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-11-29T15:19:01Z",
+        "sourceCount": "72 sources"
+      },
+      {
+        "title": "Trump ally Bannon warns of GOP 'civil war' after midterms",
+        "url": "https://www.perplexity.ai/page/trump-ally-bannon-warns-of-gop-7YMPLMT4TrGstx704kct1w",
+        "description": "Trump is pushing new tariffs even though Republicans lost Congress, while former allies like Elon Musk and Tucker Carlson break ranks.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-11-29T14:09:14Z",
+        "sourceCount": "41 sources"
+      },
       {
         "title": "Explosion near Afghan school in Kunar kills 10 and injures 110",
         "url": "https://www.perplexity.ai/page/blast-near-kunar-school-kills-4vRPxSzOTUCSb2LbHxwnuA",
@@ -1364,24 +1391,6 @@
         "sourceCount": "52 sources"
       },
       {
-        "title": "DSA leader open to working with Trump on Medicare for All",
-        "url": "https://www.perplexity.ai/page/dsa-leader-open-to-working-wit-Zz.hKZK_RGuNnjYXSK0oQQ",
-        "description": "Co-chair Ashik Siddique told Fox News universal coverage should \"transcend party lines\" as Democrats prepare to take control of Congress in January.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T23:50:12Z",
-        "sourceCount": "55 sources"
-      },
-      {
-        "title": "Iran used Musk's Starlink in attacks on U.S.",
-        "url": "https://www.perplexity.ai/page/iran-used-musk-s-starlink-in-a-bFFzTHzFSRqQo7mO2ZuMkg",
-        "description": "Citing four sources, The Washington Post says Iran relied on SpaceX's satellite internet after U.S. strikes degraded its communications in March.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T23:19:39Z",
-        "sourceCount": "43 sources"
-      },
-      {
         "title": "Tirana protest clashes leave 48 injured on Independence Day",
         "url": "https://www.perplexity.ai/page/tirana-protest-clashes-leave-4-ZbYGkFEUSJevp3Sobk7WKg",
         "description": "Police fired tear gas and water cannon as student-led demonstrators demanding Prime Minister Edi Rama's resignation hurled petrol bombs at government buildings.",
@@ -1389,6 +1398,15 @@
         "topic": "top",
         "pubDate": "2026-11-28T22:00:34Z",
         "sourceCount": "50 sources"
+      },
+      {
+        "title": "DSA leader open to working with Trump on Medicare for All",
+        "url": "https://www.perplexity.ai/page/dsa-leader-open-to-working-wit-Zz.hKZK_RGuNnjYXSK0oQQ",
+        "description": "Co-chair Ashik Siddique told Fox News universal coverage should \"transcend party lines\" as Democrats prepare to take control of Congress in January.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-11-28T23:50:12Z",
+        "sourceCount": "55 sources"
       },
       {
         "title": "Taiwan voters back ending nuclear-free homeland policy",
@@ -2685,24 +2703,6 @@
         "topic": "top",
         "pubDate": "2026-11-19T12:34:59Z",
         "sourceCount": "28 sources"
-      },
-      {
-        "title": "Zelensky urges Musk, US to lift Starshield speed caps",
-        "url": "https://www.perplexity.ai/page/zelensky-urges-musk-us-to-lift-WZtP4gEZQ6.7m3pFE7AyEQ",
-        "description": "Zelensky says the caps let Russia's jet-powered Shahed drones evade interceptors and hit energy substations as winter approaches.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-15T22:02:19Z",
-        "sourceCount": "35 sources"
-      },
-      {
-        "title": "NTSB recovers tanker data recorder in New Orleans crash",
-        "url": "https://www.perplexity.ai/page/ntsb-recovers-tanker-data-reco-r16rCT5CQHSs79dZSlOqjQ",
-        "description": "The device logs speed, course and bridge audio from the Atlantic Asphalt, which struck and sank a docked paddle-wheeler Friday.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-15T21:22:59Z",
-        "sourceCount": "11 sources"
       }
     ],
     "tech": [],
