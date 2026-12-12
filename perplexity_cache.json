@@ -1,13 +1,445 @@
 {
   "stories": [
     {
-      "title": "Trump aide Harp emailed Fed governors demanding rate cuts",
-      "url": "https://www.perplexity.ai/page/trump-aide-harp-emailed-fed-go-uLMLReTtQ5GoMugw9fgHew",
-      "description": "The Saturday message reached governors days before the Fed's policy meeting, where economists forecast a quarter-point hike Wednesday despite White House pressure.",
+      "title": "Senate passes stopgap bill, averting government shutdown",
+      "url": "https://www.perplexity.ai/page/senate-passes-stopgap-bill-ave-Vg.ZxNmJT3.6aZqTOnK0vA",
+      "description": "The 82-14 vote sends Trump a bill funding most agencies through March 19, after Sen. Rick Scott dropped a daylight saving hold.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-09T03:46:29Z",
-      "sourceCount": "47 sources"
+      "pubDate": "2026-12-12T02:13:13Z",
+      "sourceCount": "46 sources"
+    },
+    {
+      "title": "DOJ withdraws 1988 memo backing census count of migrants",
+      "url": "https://www.perplexity.ai/page/doj-withdraws-1988-memo-backin-8MjcL1nTRFai6iKjuIYY7w",
+      "description": "The Office of Legal Counsel's move removes an internal legal hurdle to excluding immigrants without legal status from 2030 House apportionment.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T23:34:47Z",
+      "sourceCount": "41 sources"
+    },
+    {
+      "title": "Commerce insiders say Huang's clout slowed Nvidia probes",
+      "url": "https://www.perplexity.ai/page/commerce-insiders-say-huang-s-bsh4aKg7QXKLxU0tubF2Og",
+      "description": "Insiders told CBS News that Commerce Secretary Lutnick and Undersecretary Kessler became bottlenecks, leaving dozens of chip smuggling cases stalled.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-12T01:36:35Z",
+      "sourceCount": "59 sources"
+    },
+    {
+      "title": "Takaichi unveils record ¥66.3 trillion defense plan",
+      "url": "https://www.perplexity.ai/page/takaichi-unveils-record-y-66-3-CRnb6DmoRMCRL8UNoMf67A",
+      "description": "The five-year plan from fiscal 2027 marks a roughly 50% jump but falls short of Washington's push for allies to spend more.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T17:29:08Z",
+      "sourceCount": "60 sources"
+    },
+    {
+      "title": "Supreme Court to hear Trump's US attorney appointment cases",
+      "url": "https://www.perplexity.ai/page/supreme-court-to-hear-trump-s-k6MQr5O5SM2qKgyyJGFv3g",
+      "description": "The justices will review lower-court rulings that disqualified Trump's unconfirmed picks to lead federal prosecutors' offices in Nevada and northern New York.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T22:19:25Z",
+      "sourceCount": "33 sources"
+    },
+    {
+      "title": "States extend ACA deadlines as vendor outage persists",
+      "url": "https://www.perplexity.ai/page/states-extend-aca-deadlines-as-8Atf9femQqOaLkmyudC52A",
+      "description": "Nine state-run marketplaces using vendor Vimo stayed offline Friday, days before Dec. 15 cutoffs, as officials probed a possible cyberattack.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-12T00:07:37Z",
+      "sourceCount": "108 sources"
+    },
+    {
+      "title": "Ukraine strikes Novatek refinery at Russia's Ust-Luga port",
+      "url": "https://www.perplexity.ai/page/ukraine-strikes-novatek-refine-l7N1puOISTaByMWbdZYOow",
+      "description": "The overnight drone attack sparked a fire at a key Baltic export hub, which Leningrad Governor Drozdenko said was later extinguished.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T16:48:58Z",
+      "sourceCount": "60 sources"
+    },
+    {
+      "title": "Trump holds Saudi nuclear deal over Israel ties, WSJ says",
+      "url": "https://www.perplexity.ai/page/trump-holds-saudi-nuclear-deal-C3kxAs3TRkOotLC.vHXHmA",
+      "description": "A senior U.S. official says the pact, set to take effect Monday, won't be finalized until Riyadh joins the Abraham Accords.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T21:38:11Z",
+      "sourceCount": "54 sources"
+    },
+    {
+      "title": "State Department rejects report on Rubio's 2027 exit",
+      "url": "https://www.perplexity.ai/page/state-department-rejects-repor-hRC2qLPUToG.ihFsGBbZlQ",
+      "description": "ABC News reported Rubio's 2027 schedule allows a possible early departure for a 2028 bid. A top department official called it \"baseless speculation.\"",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T20:50:29Z",
+      "sourceCount": "49 sources"
+    },
+    {
+      "title": "Maryland declares emergency over AI-driven cyberattacks",
+      "url": "https://www.perplexity.ai/page/maryland-declares-emergency-ov-lbJZrQzgS8OiHxN_9BBxXg",
+      "description": "Gov. Wes Moore is the first governor to take emergency action after attacks on state unemployment portals knocked Maryland's system offline.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T20:14:08Z",
+      "sourceCount": "51 sources"
+    },
+    {
+      "title": "Appeals court bars Hegseth from punishing Sen. Mark Kelly",
+      "url": "https://www.perplexity.ai/page/appeals-court-bars-hegseth-fro-H4Z0d8VOTbm5spA1HL9AsQ",
+      "description": "A divided D.C. Circuit panel upheld an injunction, finding Kelly's video urging troops to refuse illegal orders was likely protected speech.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T16:11:53Z",
+      "sourceCount": "57 sources"
+    },
+    {
+      "title": "FBI emails show White House edited DOJ Epstein memo",
+      "url": "https://www.perplexity.ai/page/fbi-emails-show-white-house-ed-psf5sgEfTKyXczN7xA8uGQ",
+      "description": "Aide Taylor Budowich suggested edits to the July 2025 statement, which dropped a planned link to more Epstein documents and photos.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T16:29:22Z",
+      "sourceCount": "64 sources"
+    },
+    {
+      "title": "Kyiv car bomb kills Brig. Gen. Sirchenko, three others",
+      "url": "https://www.perplexity.ai/page/kyiv-car-bomb-kills-brig-gen-s-bURqzupwTCyddWXpIsjYNQ",
+      "description": "Prosecutors classified Friday's blast near Sophia Square as a terrorist act, and the SBU blamed Russia's policy of destabilizing Ukraine.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T14:22:56Z",
+      "sourceCount": "38 sources"
+    },
+    {
+      "title": "Trump to host G20 at Doral resort amid ethics scrutiny",
+      "url": "https://www.perplexity.ai/page/trump-to-host-g20-at-doral-res-8_lfb7L6T9e24LOveD1kxw",
+      "description": "The Dec. 14-15 summit will bring world leaders to Trump's Miami-area golf club, which the White House says is hosting at cost.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T14:06:07Z",
+      "sourceCount": "66 sources"
+    },
+    {
+      "title": "US presses Cuban leaders to take exile in Turkey or face invasion",
+      "url": "https://www.perplexity.ai/page/us-presses-cuban-leaders-to-ta-8ZaAVyF3QoqM7DCkMkIIEQ",
+      "description": "U.S. officials signaled refusal could prompt a raid like January's capture of Venezuela's Maduro, according to The New York Times.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T11:33:54Z",
+      "sourceCount": "56 sources"
+    },
+    {
+      "title": "Putin admits fuel shortage, says it won't turn critical",
+      "url": "https://www.perplexity.ai/page/putin-admits-fuel-shortage-say-qs3uBKDYSTe5SKhTzGuJPg",
+      "description": "At his annual news conference, Putin tied the shortfall to Ukrainian refinery strikes and said Russia is importing fuel while repairing damaged plants.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T00:24:46Z",
+      "sourceCount": "46 sources"
+    },
+    {
+      "title": "Mississippi gives final OK to GOP-leaning legislative maps",
+      "url": "https://www.perplexity.ai/page/mississippi-gives-final-ok-to-J0oxyR9mR52oQp31h0N0xA",
+      "description": "Each chamber approved the other's plan, shifting three Democratic-held seats apiece toward Republicans as Democrats warn of Black vote dilution.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T17:25:47Z",
+      "sourceCount": "51 sources"
+    },
+    {
+      "title": "China confirms Xi to attend G20 summit in Miami",
+      "url": "https://www.perplexity.ai/page/china-confirms-xi-to-attend-g2-invPseK7QXGUbqnJBaa5VA",
+      "description": "Xi is set to meet Trump for a fourth time this year as Beijing sidesteps Trump's claim of a trade truce extension.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-11T11:05:42Z",
+      "sourceCount": "34 sources"
+    },
+    {
+      "title": "Dow suffers worst CPI day in four years on AI, Fed fears",
+      "url": "https://www.perplexity.ai/page/dow-suffers-worst-cpi-day-in-f-V57HpLjURqeLSp74Ebqd6Q",
+      "description": "All 11 S&P 500 sectors fell as November inflation held at 3.7%, a day after the Fed hiked rates and signaled more.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T21:59:22Z",
+      "sourceCount": "44 sources"
+    },
+    {
+      "title": "Eisenkot ousts Netanyahu, becomes Israel's prime minister",
+      "url": "https://www.perplexity.ai/page/eisenkot-ousts-netanyahu-becom-veanfxAyTaCdj2desp7kaQ",
+      "description": "The Knesset approved Eisenkot's minority coalition 58-50 on Thursday, ending Netanyahu's government after weeks of talks following the October 27 election.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T20:35:42Z",
+      "sourceCount": "65 sources"
+    },
+    {
+      "title": "House votes fourth time to curb Trump's Iran war powers",
+      "url": "https://www.perplexity.ai/page/house-votes-fourth-time-to-cur-DAEQ5sQuQ56TQWt4DYyt3w",
+      "description": "Four Republicans joined Democrats in the first vote since the GOP's midterm losses, which were widely linked to public frustration over the war.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T23:23:16Z",
+      "sourceCount": "34 sources"
+    },
+    {
+      "title": "California OKs record coastal permits amid El Niño surf",
+      "url": "https://www.perplexity.ai/page/coastal-commission-oks-record-W8TC.RzSRQKtqxAFefMpdw",
+      "description": "Regulators have approved 99 emergency permits in 2026, more than double a typical year, letting owners pile boulders with little review.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T18:36:05Z",
+      "sourceCount": "51 sources"
+    },
+    {
+      "title": "Canada creates foreign spy service for trade, diplomacy",
+      "url": "https://www.perplexity.ai/page/canada-creates-foreign-spy-ser-Vd.XVu8aQUWUsqxBtB4GNg",
+      "description": "Prime Minister Mark Carney unveiled a national intelligence strategy, making Canada no longer the only G7 country without dedicated foreign human intelligence.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T17:11:58Z",
+      "sourceCount": "27 sources"
+    },
+    {
+      "title": "Trump signs crime order, urges life terms for juveniles",
+      "url": "https://www.perplexity.ai/page/trump-signs-crime-order-urges-hIDS56ExTU29yeHfW3UKJw",
+      "description": "Trump cited a Chinese immigrant chef's fatal subway beating as the order tasks the Justice Department with drafting model state crime laws.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T18:36:06Z",
+      "sourceCount": "33 sources"
+    },
+    {
+      "title": "Foreign adversary breached US Cyber Command, sources say",
+      "url": "https://www.perplexity.ai/page/foreign-adversary-breached-us-CO9d_bImR7SsDPGMiftDcQ",
+      "description": "Hackers breached two internal Cyber Command networks as Pentagon disconnected several software factories from the internet amid a wave of federal intrusions.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T17:02:34Z",
+      "sourceCount": "71 sources"
+    },
+    {
+      "title": "Mangione loses double jeopardy bid in state murder case",
+      "url": "https://www.perplexity.ai/page/mangione-loses-double-jeopardy-_3NEOJVbQP6VwuebuGL8kw",
+      "description": "Justice Gregory Carro is moving toward a Feb. 9 trial despite Mangione's federal guilty plea. Defense lawyers say they will appeal.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T15:13:22Z",
+      "sourceCount": "49 sources"
+    },
+    {
+      "title": "Trump says US will extend China trade truce before Xi talks",
+      "url": "https://www.perplexity.ai/page/trump-says-us-will-extend-chin-4jfrbKVRSR.MHtPOv8XpRg",
+      "description": "Trump gave no timeframe for extending the pause, which expires Jan. 10, ahead of meeting Xi at next week's G20 in Miami.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T16:11:36Z",
+      "sourceCount": "39 sources"
+    },
+    {
+      "title": "Blanche confirms FBI chief Patel's unannounced Moscow trip",
+      "url": "https://www.perplexity.ai/page/blanche-confirms-fbi-chief-pat-peVMMlGrRxyYFB796SXssA",
+      "description": "The attorney general said the Dec. 6-8 visit, the first by an FBI director since 2013, focused on cybersecurity and counterterrorism cooperation.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T14:10:16Z",
+      "sourceCount": "92 sources"
+    },
+    {
+      "title": "US consumer prices fall in November, first drop since June",
+      "url": "https://www.perplexity.ai/page/us-consumer-prices-fall-in-nov-vcYWjy7yTx2gm12khvve0Q",
+      "description": "Cheaper gasoline pushed the CPI down 0.1%, but annual inflation held at 3.7%, a day after the Fed raised rates again.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T13:49:44Z",
+      "sourceCount": "54 sources"
+    },
+    {
+      "title": "Putin vows Donetsk capture, touts nuclear edge over NATO",
+      "url": "https://www.perplexity.ai/page/putin-vows-donetsk-capture-tou-_5svTV0MSt.NILggug1MQg",
+      "description": "At his annual news conference, Russia's president claimed battlefield momentum but declined to offer a timeline for ending the nearly five-year war.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T11:13:24Z",
+      "sourceCount": "38 sources"
+    },
+    {
+      "title": "Mamdani, NYC Council strike deal on Amazon delivery bill",
+      "url": "https://www.perplexity.ai/page/mamdani-nyc-council-strike-dea-wEtkY4rQRTeBxARG3WVg3A",
+      "description": "Revised bill drops a direct-hiring mandate but bars Amazon from controlling contractor drivers; a council vote is scheduled Dec. 17.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T11:12:11Z",
+      "sourceCount": "48 sources"
+    },
+    {
+      "title": "Raskin says FBI hack hit 100,000, accuses Patel of cover-up",
+      "url": "https://www.perplexity.ai/page/raskin-says-fbi-hack-hit-10000-HbzEgUlhR3ORjLCApit5yA",
+      "description": "The House Judiciary Democrat says stolen files include clearance records on White House staff and judges, and he demanded Patel testify.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T11:08:55Z",
+      "sourceCount": "29 sources"
+    },
+    {
+      "title": "Trump rules out Iran troop pullout as funding talks stall",
+      "url": "https://www.perplexity.ai/page/trump-rules-out-iran-troop-pul-oY_ytcVnRWW.nX_t4RSAxQ",
+      "description": "Trump said U.S. forces are \"winning\" against Iran as Senate Democrats blocked a year-end bill ahead of Friday's shutdown deadline.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T02:40:16Z",
+      "sourceCount": "42 sources"
+    },
+    {
+      "title": "Senate Democrats block Thune's year-end funding megabill",
+      "url": "https://www.perplexity.ai/page/senate-democrats-block-thune-s-C43RMLjwRbyj2wKzIxrbVA",
+      "description": "The 45-50 procedural vote came hours after the House passed a narrower stopgap, with federal funding set to expire Friday night.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T00:31:07Z",
+      "sourceCount": "30 sources"
+    },
+    {
+      "title": "Blanche offers Mamdani federal agents for NYC subways",
+      "url": "https://www.perplexity.ai/page/blanche-offers-mamdani-federal-7YJVqMOmRPChjdqqem_qwA",
+      "description": "The letter followed chef Jacky Liang's fatal beating. It came after Mamdani said he told Trump the city needs no federal troops.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T23:20:16Z",
+      "sourceCount": "39 sources"
+    },
+    {
+      "title": "Email shows CENTCOM chief warned of weak Iran postwar plan",
+      "url": "https://www.perplexity.ai/page/email-shows-centcom-chief-warn-fd.kfUJyTrKt8a942HSuVg",
+      "description": "Adm. Brad Cooper's Feb. 15 email warned skipping postwar planning risked a failed state or a more radical Iranian regime.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-10T00:33:45Z",
+      "sourceCount": "48 sources"
+    },
+    {
+      "title": "Carney proposes global tech stability council on AI threats",
+      "url": "https://www.perplexity.ai/page/carney-proposes-global-tech-st-svy8W6mSTu6ej0Cf0pGWSg",
+      "description": "Addressing the House of Commons, Carney said the body would mirror the Financial Stability Board he chaired, after cyberattacks hit federal departments.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T22:07:23Z",
+      "sourceCount": "50 sources"
+    },
+    {
+      "title": "Watchdog finds Bessent, Lutnick, Noem broke Hatch Act",
+      "url": "https://www.perplexity.ai/page/watchdog-finds-bessent-lutnick-sxeq1CcDS2eQjJ61jXqLSw",
+      "description": "The Office of Special Counsel said the officials improperly campaigned against Zohran Mamdani, but any discipline is up to President Trump.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T23:30:28Z",
+      "sourceCount": "37 sources"
+    },
+    {
+      "title": "House passes Steil stock trading ban, rejects Luna bill",
+      "url": "https://www.perplexity.ai/page/house-passes-steil-stock-tradi-Ybdm81AmQZOLie0WTvnpTA",
+      "description": "The narrower GOP bill bars members of Congress, the president and justices from buying new stocks but faces steep Senate odds.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T22:53:41Z",
+      "sourceCount": "35 sources"
+    },
+    {
+      "title": "Nvidia files delayed 10-Q, beating final SEC deadline",
+      "url": "https://www.perplexity.ai/page/nvidia-files-delayed-10-q-beat-CX9shNT.TySFejs5KeFgPQ",
+      "description": "The filing avoids a Nasdaq delinquency notice after Nvidia disclosed material control weaknesses tied to personal relationships senior management didn't disclose.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T21:59:49Z",
+      "sourceCount": "51 sources"
+    },
+    {
+      "title": "Trump admin ends American Bar Association's law school accreditor role",
+      "url": "https://www.perplexity.ai/page/education-department-ends-aba-HpAvMYTQQbKERWjjvtcAyw",
+      "description": "Under Secretary Nicholas Kent cited the ABA council's lack of independence, ending its 74-year run; affected schools get 18 months to switch.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T23:05:14Z",
+      "sourceCount": "36 sources"
+    },
+    {
+      "title": "New lawsuits accuse Cesar Chavez of abusing young girls",
+      "url": "https://www.perplexity.ai/page/new-lawsuits-accuse-cesar-chav-WRnOU.bvSnKhbKpFuVrkiw",
+      "description": "Two women allege the late UFW co-founder abused them as children at his compound near Bakersfield during the 1980s.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T21:10:38Z",
+      "sourceCount": "43 sources"
+    },
+    {
+      "title": "Warren seeks new AI regulator, jail time for executives",
+      "url": "https://www.perplexity.ai/page/warren-seeks-new-ai-regulator-OAq.x25nQLSG9xae6Goskw",
+      "description": "In a Council on Foreign Relations address, the incoming Senate Banking chair cites Nvidia's Jensen Huang as proof AI can't police itself.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T20:59:14Z",
+      "sourceCount": "46 sources"
+    },
+    {
+      "title": "Trump says Fed trying to 'kill' economy after rate hike",
+      "url": "https://www.perplexity.ai/page/trump-says-fed-trying-to-kill-60vVikRpQE2DU2jbvTgYYQ",
+      "description": "The FOMC voted 12-0 to raise rates a quarter point to 4%-4.25%, its second hike in three months, and signaled more in 2027.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T21:49:05Z",
+      "sourceCount": "50 sources"
+    },
+    {
+      "title": "COVID grows in 46 states as Perijove variant spreads",
+      "url": "https://www.perplexity.ai/page/covid-grows-in-46-states-as-pe-2G6rijoBQJyAMiY1BwtduA",
+      "description": "The PJ.2.1 strain made up about one in five sequenced U.S. samples, according to the CDC, though hospitalizations remain low.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T15:36:10Z",
+      "sourceCount": "41 sources"
+    },
+    {
+      "title": "NYT finds key records missing from DOJ Epstein release",
+      "url": "https://www.perplexity.ai/page/nyt-finds-key-records-missing-KupkIZs.RDi.RUD0Mfaifw",
+      "description": "The gaps include FBI interview notes, a Trump tip, DEA probe records and Bannon footage. The DOJ says it followed the law.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T14:18:24Z",
+      "sourceCount": "26 sources"
+    },
+    {
+      "title": "Fed raises rates a quarter point despite Trump pressure",
+      "url": "https://www.perplexity.ai/page/fed-raises-rates-a-quarter-poi-fii4PkWhTpuf3CAbSgWvvQ",
+      "description": "The FOMC voted 12-0 to lift the federal funds rate to 4%-4.25%, its second hike this year, citing elevated inflation.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T19:14:55Z",
+      "sourceCount": "51 sources"
+    },
+    {
+      "title": "Rubio calls Zelenskiy 'ungrateful' over Trump remarks",
+      "url": "https://www.perplexity.ai/page/rubio-calls-zelenskiy-ungratef-A3oczBc8QaG1CWv7HGALKw",
+      "description": "The secretary of state said Ukraine would not exist without U.S. support after Zelenskiy told Politico Trump doesn't want Kyiv to win.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T18:20:53Z",
+      "sourceCount": "54 sources"
+    },
+    {
+      "title": "Diplomats decry deportation push before Supreme Court case",
+      "url": "https://www.perplexity.ai/page/diplomats-decry-deportation-pu-gJw8ZqfvRoOvXnzI_51JRg",
+      "description": "State Department officials say embassies face mounting pressure to secure third-country deportee deals ahead of Supreme Court arguments Wednesday on the policy.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T13:22:24Z",
+      "sourceCount": "27 sources"
     },
     {
       "title": "Pelosi urges bold change in final House floor speech",
@@ -19,15 +451,6 @@
       "sourceCount": "51 sources"
     },
     {
-      "title": "Lithuania backs Polish plan to intercept Russian missiles",
-      "url": "https://www.perplexity.ai/page/lithuania-backs-polish-plan-to-G5Go.H0LQCeF1.fEWUMchg",
-      "description": "Presidential adviser Deividas Matulionis called the NATO interceptions defensive, though Poland ruled out acting alone and allies remain divided.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-09T00:54:17Z",
-      "sourceCount": "42 sources"
-    },
-    {
       "title": "Senate blocks bid to halt Trump's Saudi nuclear deal",
       "url": "https://www.perplexity.ai/page/senate-blocks-bid-to-halt-trum-0l45W_3eSW2WdLYshJJ.1Q",
       "description": "The narrow vote clears a path for the 30-year civilian nuclear pact to take effect this month, despite Democrats' proliferation concerns.",
@@ -35,6 +458,15 @@
       "topic": "top",
       "pubDate": "2026-12-09T00:59:10Z",
       "sourceCount": "32 sources"
+    },
+    {
+      "title": "Lithuania backs Polish plan to intercept Russian missiles",
+      "url": "https://www.perplexity.ai/page/lithuania-backs-polish-plan-to-G5Go.H0LQCeF1.fEWUMchg",
+      "description": "Presidential adviser Deividas Matulionis called the NATO interceptions defensive, though Poland ruled out acting alone and allies remain divided.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-09T00:54:17Z",
+      "sourceCount": "42 sources"
     },
     {
       "title": "Judge leans toward keeping East Potomac golf course open",
@@ -55,15 +487,6 @@
       "sourceCount": "19 sources"
     },
     {
-      "title": "Projectile hits Riyadh's Kingdom Tower after Houthi warning",
-      "url": "https://www.perplexity.ai/page/projectile-hits-riyadh-s-kingd-Na4ZaCs9T9aA6giAt1X7Mg",
-      "description": "The strike came shortly after Saudi air defenses intercepted two Houthi cruise missiles aimed at the Riyadh region, the coalition said.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T23:18:47Z",
-      "sourceCount": "72 sources"
-    },
-    {
       "title": "China secretly tried US seismologist before Trump-Xi talks",
       "url": "https://www.perplexity.ai/page/china-secretly-tried-us-seismo-WRvzVzziSaWRzPISyDL_oA",
       "description": "Youlin Chen faced a closed-door espionage trial Oct. 20 with U.S. diplomats barred, according to U.S. officials and his wife.",
@@ -73,49 +496,13 @@
       "sourceCount": "52 sources"
     },
     {
-      "title": "Trump to spend 23 days in Florida, longest of presidency",
-      "url": "https://www.perplexity.ai/page/trump-to-spend-23-days-in-flor-eAMS7N2mR96FI.ABprrvkA",
-      "description": "The Mar-a-Lago stay, starting Saturday, includes hosting the G20 summit at Doral and coincides with a Friday government funding deadline.",
+      "title": "Supreme Court leans toward Trump on third-country removals",
+      "url": "https://www.perplexity.ai/page/supreme-court-leans-toward-tru-AZyjem_YSC.cj2fl1xV8Ww",
+      "description": "Several justices, including Chief Justice John Roberts, still pressed the government over giving migrants only 24 hours' notice to raise fear claims.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-08T19:39:42Z",
-      "sourceCount": "44 sources"
-    },
-    {
-      "title": "Justices appear open to Arizona voter citizenship rule",
-      "url": "https://www.perplexity.ai/page/justices-appear-open-to-arizon-5SwTsZd2RDebzVDLBVYypA",
-      "description": "Arguments Tuesday also showed divisions over Arizona's late voter-roll purges of suspected noncitizens. A ruling is expected by early July.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T19:34:07Z",
-      "sourceCount": "48 sources"
-    },
-    {
-      "title": "DOJ indicts Chinese executive over Megaspeed Nvidia servers",
-      "url": "https://www.perplexity.ai/page/doj-indicts-chinese-executive-guYRocfVSt2ZnlwtO7S8uQ",
-      "description": "Prosecutors allege Shuwei Shao worked with Super Micro co-founder Wally Liaw to ship Nvidia-powered servers to Chinese clients, including a military-linked conglomerate.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T16:59:38Z",
-      "sourceCount": "54 sources"
-    },
-    {
-      "title": "Trump declares 2009 Fort Hood shooting act of terrorism",
-      "url": "https://www.perplexity.ai/page/trump-declares-2009-fort-hood-l1V9ZPhdSoubThvjTYI5wA",
-      "description": "Trump also raised the official death toll to 14 to include Pfc. Francheska Velez's unborn child, days after Nidal Hasan's firing-squad execution.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T21:26:28Z",
-      "sourceCount": "65 sources"
-    },
-    {
-      "title": "House GOP unveils stopgap funding bill through March 19",
-      "url": "https://www.perplexity.ai/page/house-gop-unveils-stopgap-fund-Ksrd1.zUSu.7hWnOiQc_yw",
-      "description": "The narrow bill omits Iran war limits sought by Democrats, setting up a clash with Thune's push for a sweeping year-end package.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T18:38:48Z",
-      "sourceCount": "43 sources"
+      "pubDate": "2026-12-09T17:47:52Z",
+      "sourceCount": "39 sources"
     },
     {
       "title": "Ocasio-Cortez to run for Schumer's Senate seat in 2028",
@@ -127,15 +514,6 @@
       "sourceCount": "78 sources"
     },
     {
-      "title": "Nearly 2 million fewer children on SNAP after overhaul",
-      "url": "https://www.perplexity.ai/page/nearly-2-million-fewer-childre-CgpJYK0TQ5ePunREtp59FA",
-      "description": "Children make up roughly a third of the millions who left SNAP since President Trump's 2025 law, as states tighten paperwork rules.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T19:01:40Z",
-      "sourceCount": "32 sources"
-    },
-    {
       "title": "Saxony-Anhalt elects Germany's first far-right state government since World War II",
       "url": "https://www.perplexity.ai/page/saxony-anhalt-elects-afd-s-sie-5qbylGIYS7.o3NnMu.wQNw",
       "description": "Siegmund, 36, won 44 votes in a second-round secret ballot in the Landtag, so at least five rival lawmakers backed him.",
@@ -145,13 +523,22 @@
       "sourceCount": "57 sources"
     },
     {
-      "title": "Analysis traces fake Macron-Burnham transcript to Russia",
-      "url": "https://www.perplexity.ai/page/analysis-traces-fake-macron-bu-XOlxFtIySTiNU2T4Dfx1hA",
-      "description": "The Insider found Russian-style errors in the fake call transcript, which U.S. envoys raised in peace talks, the Kyiv Independent reports.",
+      "title": "Trump declares 2009 Fort Hood shooting act of terrorism",
+      "url": "https://www.perplexity.ai/page/trump-declares-2009-fort-hood-l1V9ZPhdSoubThvjTYI5wA",
+      "description": "Trump also raised the official death toll to 14 to include Pfc. Francheska Velez's unborn child, days after Nidal Hasan's firing-squad execution.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-08T03:39:09Z",
-      "sourceCount": "29 sources"
+      "pubDate": "2026-12-08T21:26:28Z",
+      "sourceCount": "65 sources"
+    },
+    {
+      "title": "Justices appear open to Arizona voter citizenship rule",
+      "url": "https://www.perplexity.ai/page/justices-appear-open-to-arizon-5SwTsZd2RDebzVDLBVYypA",
+      "description": "Arguments Tuesday also showed divisions over Arizona's late voter-roll purges of suspected noncitizens. A ruling is expected by early July.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-08T19:34:07Z",
+      "sourceCount": "48 sources"
     },
     {
       "title": "Mamdani seeks $8 billion tax hike beyond Hochul's plan",
@@ -172,6 +559,15 @@
       "sourceCount": "71 sources"
     },
     {
+      "title": "Analysis traces fake Macron-Burnham transcript to Russia",
+      "url": "https://www.perplexity.ai/page/analysis-traces-fake-macron-bu-XOlxFtIySTiNU2T4Dfx1hA",
+      "description": "The Insider found Russian-style errors in the fake call transcript, which U.S. envoys raised in peace talks, the Kyiv Independent reports.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-08T03:39:09Z",
+      "sourceCount": "29 sources"
+    },
+    {
       "title": "Zelensky urges US to stop 'balancing' and pressure Putin",
       "url": "https://www.perplexity.ai/page/zelensky-urges-us-to-stop-bala-Nvl8qFLrTUmwjGMAyROk9g",
       "description": "The Ukrainian leader also urged the incoming Democratic-majority Congress not to \"be afraid\" to back Kyiv as U.S.-brokered peace talks stall.",
@@ -179,6 +575,15 @@
       "topic": "top",
       "pubDate": "2026-12-08T02:30:01Z",
       "sourceCount": "65 sources"
+    },
+    {
+      "title": "Trump to spend 23 days in Florida, longest of presidency",
+      "url": "https://www.perplexity.ai/page/trump-to-spend-23-days-in-flor-eAMS7N2mR96FI.ABprrvkA",
+      "description": "The Mar-a-Lago stay, starting Saturday, includes hosting the G20 summit at Doral and coincides with a Friday government funding deadline.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-08T19:39:42Z",
+      "sourceCount": "44 sources"
     },
     {
       "title": "Pentagon plans to bar Canada from US-led military exercises",
@@ -190,15 +595,6 @@
       "sourceCount": "73 sources"
     },
     {
-      "title": "Trump-allied nonprofit raised $257M from secret donors",
-      "url": "https://www.perplexity.ai/page/trump-allied-nonprofit-raised-oUGkds3sQMm9uLNCA5Dy2w",
-      "description": "A tax filing shows Securing American Greatness roughly doubled the publicly known 2025 fundraising total for Trump's political network.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T01:00:48Z",
-      "sourceCount": "37 sources"
-    },
-    {
       "title": "MPs back Burnham's EU reset bill by 397 votes to 116",
       "url": "https://www.perplexity.ai/page/mps-back-burnham-s-eu-reset-bi-w3LY3D40TZyrFIzLIKeqGw",
       "description": "The European Partnership Bill, which ends most post-Brexit food checks and creates a youth mobility scheme, now moves to committee stage.",
@@ -208,22 +604,13 @@
       "sourceCount": "43 sources"
     },
     {
-      "title": "17-year-old indicted for murder in subway killing of chef",
-      "url": "https://www.perplexity.ai/page/17-year-old-indicted-for-murde-GjSnb2LGRlSQa0GY8NVqyQ",
-      "description": "Brooklyn DA Eric Gonzalez said the teen faces up to life in prison. He will be arraigned Dec. 14.",
+      "title": "Nearly 2 million fewer children on SNAP after overhaul",
+      "url": "https://www.perplexity.ai/page/nearly-2-million-fewer-childre-CgpJYK0TQ5ePunREtp59FA",
+      "description": "Children make up roughly a third of the millions who left SNAP since President Trump's 2025 law, as states tighten paperwork rules.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-07T23:21:38Z",
-      "sourceCount": "61 sources"
-    },
-    {
-      "title": "Hegseth drafts order to halt Ukraine aid in shutdown",
-      "url": "https://www.perplexity.ai/page/hegseth-drafts-order-to-halt-u-b56gQC.iRTqEGcDgxl686Q",
-      "description": "The Pentagon memo would also redeploy U.S. troops from NATO countries, as Trump threatens a global pullback before Friday's funding deadline.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T00:32:55Z",
-      "sourceCount": "68 sources"
+      "pubDate": "2026-12-08T19:01:40Z",
+      "sourceCount": "32 sources"
     },
     {
       "title": "Schumer unveils Democratic majority's first 100-day agenda",
@@ -235,6 +622,15 @@
       "sourceCount": "34 sources"
     },
     {
+      "title": "17-year-old indicted for murder in subway killing of chef",
+      "url": "https://www.perplexity.ai/page/17-year-old-indicted-for-murde-GjSnb2LGRlSQa0GY8NVqyQ",
+      "description": "Brooklyn DA Eric Gonzalez said the teen faces up to life in prison. He will be arraigned Dec. 14.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-07T23:21:38Z",
+      "sourceCount": "61 sources"
+    },
+    {
       "title": "State Department shuts SHIFTS payment system after hack",
       "url": "https://www.perplexity.ai/page/state-department-shuts-shifts-YBcHzDGeSNm.u5kM4dh2bQ",
       "description": "The tool, used by embassies to pay foreign vendors and process payroll, remained offline Monday as engineers patched vulnerabilities, NBC News reported.",
@@ -242,6 +638,15 @@
       "topic": "top",
       "pubDate": "2026-12-07T22:51:19Z",
       "sourceCount": "90 sources"
+    },
+    {
+      "title": "Trump-allied nonprofit raised $257M from secret donors",
+      "url": "https://www.perplexity.ai/page/trump-allied-nonprofit-raised-oUGkds3sQMm9uLNCA5Dy2w",
+      "description": "A tax filing shows Securing American Greatness roughly doubled the publicly known 2025 fundraising total for Trump's political network.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-08T01:00:48Z",
+      "sourceCount": "37 sources"
     },
     {
       "title": "Conservative groups urge CMS to extend Obamacare deadline",
@@ -253,15 +658,6 @@
       "sourceCount": "51 sources"
     },
     {
-      "title": "Vance defends using $300M TikTok settlement for Trump arch",
-      "url": "https://www.perplexity.ai/page/vance-defends-using-300m-tikto-ypjLz3QoR0yz2qNn_zcZvQ",
-      "description": "Democrats taking control of Congress in January vowed investigations, calling the transfer to a Park Service account an unlawful bypass of Congress.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-07T23:23:20Z",
-      "sourceCount": "54 sources"
-    },
-    {
       "title": "Supreme Court divided over parents' suit on trans runaways",
       "url": "https://www.perplexity.ai/page/supreme-court-divided-over-par-UlhhNtFnTkS7N7V6CmG1yw",
       "description": "Justices heard arguments Monday on whether parents can challenge a Washington law letting shelters skip parental notice for youth seeking gender-affirming care.",
@@ -269,6 +665,15 @@
       "topic": "top",
       "pubDate": "2026-12-07T19:32:34Z",
       "sourceCount": "49 sources"
+    },
+    {
+      "title": "Vance defends using $300M TikTok settlement for Trump arch",
+      "url": "https://www.perplexity.ai/page/vance-defends-using-300m-tikto-ypjLz3QoR0yz2qNn_zcZvQ",
+      "description": "Democrats taking control of Congress in January vowed investigations, calling the transfer to a Park Service account an unlawful bypass of Congress.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-07T23:23:20Z",
+      "sourceCount": "54 sources"
     },
     {
       "title": "California bill would embed state auditors in AI labs",
@@ -298,15 +703,6 @@
       "sourceCount": "84 sources"
     },
     {
-      "title": "Congress strikes aviation safety deal after DC midair crash",
-      "url": "https://www.perplexity.ai/page/congress-strikes-aviation-safe-oSN2qRRkSIOVL_751atFLg",
-      "description": "The compromise would require military and civilian aircraft to carry ADS-B In tracking systems by 2031, but still needs congressional approval.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-07T17:30:01Z",
-      "sourceCount": "45 sources"
-    },
-    {
       "title": "Tesla, SpaceX end merger talks after valuation deadlock",
       "url": "https://www.perplexity.ai/page/tesla-spacex-end-merger-talks-Uv29VsEeRXyl4yOZRCL3_w",
       "description": "Tesla said in an SEC filing Monday special committees couldn't agree on terms, scuttling what would have been history's largest corporate merger.",
@@ -316,15 +712,6 @@
       "sourceCount": "45 sources"
     },
     {
-      "title": "Prosecutors charge 31 in alleged $730M Obamacare fraud",
-      "url": "https://www.perplexity.ai/page/prosecutors-charge-31-in-alleg-uYbvPqN.Rn6qULVTCx7pGw",
-      "description": "Defendants allegedly enrolled over 536,000 fictitious people, with some men wearing wigs and dresses to take Missouri broker exams, an official says.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-07T17:14:28Z",
-      "sourceCount": "68 sources"
-    },
-    {
       "title": "Hochul pitches $3B in tax hikes for universal child care",
       "url": "https://www.perplexity.ai/page/hochul-pitches-3b-in-tax-hikes-nMW8rGAGRiaF57Ig11wyGg",
       "description": "The governor's op-ed proposes raising the corporate rate on large firms and withholding pass-through taxes for those earning $2 million or more.",
@@ -332,6 +719,24 @@
       "topic": "top",
       "pubDate": "2026-12-07T11:09:33Z",
       "sourceCount": "43 sources"
+    },
+    {
+      "title": "Trump threatens troop pullback, Ukraine aid cut in shutdown",
+      "url": "https://www.perplexity.ai/page/trump-threatens-troop-pullback-wVPnVvXcQdiPofOngLbhjQ",
+      "description": "A Pentagon official called the warning \"reality\" as Congress faces a Friday deadline amid a dispute over curbing the Iran war.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-07T20:36:37Z",
+      "sourceCount": "31 sources"
+    },
+    {
+      "title": "Prosecutors charge 31 in alleged $730M Obamacare fraud",
+      "url": "https://www.perplexity.ai/page/prosecutors-charge-31-in-alleg-uYbvPqN.Rn6qULVTCx7pGw",
+      "description": "Defendants allegedly enrolled over 536,000 fictitious people, with some men wearing wigs and dresses to take Missouri broker exams, an official says.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-07T17:14:28Z",
+      "sourceCount": "68 sources"
     },
     {
       "title": "US rebuffs Japan's push to expand Patriot missile output",
@@ -442,13 +847,13 @@
       "sourceCount": "65 sources"
     },
     {
-      "title": "Trump names U.N. envoy Waltz White House press secretary",
-      "url": "https://www.perplexity.ai/page/trump-names-u-n-envoy-waltz-wh-TDb0UYj.QtyRKVbjg2iM0A",
-      "description": "Waltz lost his national security adviser job over the Signal chat leak. He now takes over a press office that has struggled to keep a permanent spokesperson.",
+      "title": "Saudi coalition strikes back as Houthis threaten Riyadh",
+      "url": "https://www.perplexity.ai/page/saudi-coalition-strikes-back-a-B5RYe9PfRFOx90UAesAirg",
+      "description": "The coalition told civilians to leave a fuel depot near Sanaa. The Houthis told workers at Aramco's Riyadh headquarters to evacuate.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-05T05:13:06Z",
-      "sourceCount": "65 sources"
+      "pubDate": "2026-12-05T17:04:35Z",
+      "sourceCount": "48 sources"
     },
     {
       "title": "Russia suffers record November losses for minimal gains",
@@ -460,6 +865,15 @@
       "sourceCount": "46 sources"
     },
     {
+      "title": "Trump names U.N. envoy Waltz White House press secretary",
+      "url": "https://www.perplexity.ai/page/trump-names-u-n-envoy-waltz-wh-TDb0UYj.QtyRKVbjg2iM0A",
+      "description": "Waltz lost his national security adviser job over the Signal chat leak. He now takes over a press office that has struggled to keep a permanent spokesperson.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-05T05:13:06Z",
+      "sourceCount": "65 sources"
+    },
+    {
       "title": "ICE officer shoots fleeing man in San Antonio, police say",
       "url": "https://www.perplexity.ai/page/ice-officer-shoots-fleeing-man-KpL4ejgfQ6iQmw9BrUD4BQ",
       "description": "Running from immigration agents after an attempted traffic stop, the man was hospitalized in critical condition; San Antonio's mayor demanded answers.",
@@ -467,15 +881,6 @@
       "topic": "top",
       "pubDate": "2026-12-04T23:30:10Z",
       "sourceCount": "38 sources"
-    },
-    {
-      "title": "Nvidia delays quarterly filing, flags control weaknesses",
-      "url": "https://www.perplexity.ai/page/nvidia-delays-quarterly-filing-nTKryNgpRtKnV2a0xZMf9A",
-      "description": "The chipmaker tied the material weaknesses to a board probe of CEO Jensen Huang, marking its first missed filing deadline since 2006.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-04T22:15:08Z",
-      "sourceCount": "59 sources"
     },
     {
       "title": "China used AI tool to hack US agencies, officials say",
@@ -514,13 +919,13 @@
       "sourceCount": "81 sources"
     },
     {
-      "title": "Supreme Court to weigh third-country deportations Dec. 9",
-      "url": "https://www.perplexity.ai/page/supreme-court-to-weigh-third-c-Nah2wlooSsKUfRGUvXTm0g",
-      "description": "A new tracker counts more than 29,000 third-country removals since January 2025 as Catholic bishops urge justices to reject the policy.",
+      "title": "Nvidia's Huang had nuclear clearance revoked, CNN reports",
+      "url": "https://www.perplexity.ai/page/nvidia-s-huang-had-nuclear-cle-8AeJwFElTKaiQ6MvxXfj9A",
+      "description": "The report came hours after Huang told the Senate Banking Committee he was \"not sure\" whether he still held a clearance.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-04T11:14:18Z",
-      "sourceCount": "74 sources"
+      "pubDate": "2026-12-04T01:03:23Z",
+      "sourceCount": "53 sources"
     },
     {
       "title": "US workers' share of income dips below 50% as profits soar",
@@ -530,15 +935,6 @@
       "topic": "top",
       "pubDate": "2026-12-04T02:34:11Z",
       "sourceCount": "27 sources"
-    },
-    {
-      "title": "Nvidia's Huang had nuclear clearance revoked, CNN reports",
-      "url": "https://www.perplexity.ai/page/nvidia-s-huang-had-nuclear-cle-8AeJwFElTKaiQ6MvxXfj9A",
-      "description": "The report came hours after Huang told the Senate Banking Committee he was \"not sure\" whether he still held a clearance.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-04T01:03:23Z",
-      "sourceCount": "53 sources"
     },
     {
       "title": "Judge clears Kennedy Center closure for 2-year renovation",
@@ -595,13 +991,13 @@
       "sourceCount": "39 sources"
     },
     {
-      "title": "Trump signs bipartisan energy permitting overhaul into law",
-      "url": "https://www.perplexity.ai/page/trump-signs-bipartisan-energy-PMZ6j8zDSQCXl4WVKrf4Cg",
-      "description": "The law sets two-year targets for environmental reviews, limits lawsuits and requires AI data centers to cover their own power costs.",
+      "title": "Trump denies report he's seeking Hegseth replacement",
+      "url": "https://www.perplexity.ai/page/trump-denies-report-he-s-seeki-m9AUOTVbTDy2O60lsjx8Ig",
+      "description": "Trump called a Washington Post report that he polled allies on Pentagon successors \"false,\" saying he is \"very happy\" with Hegseth's work.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-03T21:11:17Z",
-      "sourceCount": "75 sources"
+      "pubDate": "2026-12-03T14:13:31Z",
+      "sourceCount": "45 sources"
     },
     {
       "title": "Duffy blames L3Harris for ground stop, admits FAA lapses",
@@ -613,24 +1009,6 @@
       "sourceCount": "57 sources"
     },
     {
-      "title": "Southern California storm floods LA, one presumed dead",
-      "url": "https://www.perplexity.ai/page/southern-california-storm-floo-KKM_sqrJTTOC5tfZJ.8dJQ",
-      "description": "A debris flow struck a Lake Sherwood home in Ventura County, while flash flood warnings covered more than 16 million people.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-02T00:51:32Z",
-      "sourceCount": "78 sources"
-    },
-    {
-      "title": "Trump denies report he's seeking Hegseth replacement",
-      "url": "https://www.perplexity.ai/page/trump-denies-report-he-s-seeki-m9AUOTVbTDy2O60lsjx8Ig",
-      "description": "Trump called a Washington Post report that he polled allies on Pentagon successors \"false,\" saying he is \"very happy\" with Hegseth's work.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-03T14:13:31Z",
-      "sourceCount": "45 sources"
-    },
-    {
       "title": "Rep. Pressley hospitalized after 'debilitating head pain'",
       "url": "https://www.perplexity.ai/page/rep-pressley-hospitalized-afte-S9nEAw4QRG2sZs6f1RpIRw",
       "description": "Her office said she found the Capitol's attending physician office unexpectedly closed before EMTs took her to a hospital.",
@@ -638,6 +1016,24 @@
       "topic": "top",
       "pubDate": "2026-12-02T03:05:24Z",
       "sourceCount": "31 sources"
+    },
+    {
+      "title": "Trump's Russian diesel deal falters as last tanker leaves",
+      "url": "https://www.perplexity.ai/page/trump-s-russian-diesel-deal-fa-zJYpinnETiam9t_cuxlg2g",
+      "description": "The Agioi Fanendes left waters off New York for a non-US destination, meaning no fuel from the October pact reached American shores.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-02T18:08:26Z",
+      "sourceCount": "63 sources"
+    },
+    {
+      "title": "Southern California storm floods LA, one presumed dead",
+      "url": "https://www.perplexity.ai/page/southern-california-storm-floo-KKM_sqrJTTOC5tfZJ.8dJQ",
+      "description": "A debris flow struck a Lake Sherwood home in Ventura County, while flash flood warnings covered more than 16 million people.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-02T00:51:32Z",
+      "sourceCount": "78 sources"
     },
     {
       "title": "Pentagon confirms China tested space weapon in orbit",
@@ -649,13 +1045,13 @@
       "sourceCount": "58 sources"
     },
     {
-      "title": "Trump's Russian diesel deal falters as last tanker leaves",
-      "url": "https://www.perplexity.ai/page/trump-s-russian-diesel-deal-fa-zJYpinnETiam9t_cuxlg2g",
-      "description": "The Agioi Fanendes left waters off New York for a non-US destination, meaning no fuel from the October pact reached American shores.",
+      "title": "Senate passes new Epstein files bill, sending it to Trump",
+      "url": "https://www.perplexity.ai/page/senate-passes-new-epstein-file-6uIhgxJ5R2i1jwAk9e44TA",
+      "description": "Approved unanimously after a 419-4 House vote, the bill would let survivors and state prosecutors sue the Justice Department over withheld files.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-02T18:08:26Z",
-      "sourceCount": "63 sources"
+      "pubDate": "2026-12-02T17:10:05Z",
+      "sourceCount": "73 sources"
     },
     {
       "title": "Warren Buffett, the 'Oracle of Omaha,' dies at 96",
@@ -676,40 +1072,13 @@
       "sourceCount": "43 sources"
     },
     {
-      "title": "Senate passes new Epstein files bill, sending it to Trump",
-      "url": "https://www.perplexity.ai/page/senate-passes-new-epstein-file-6uIhgxJ5R2i1jwAk9e44TA",
-      "description": "Approved unanimously after a 419-4 House vote, the bill would let survivors and state prosecutors sue the Justice Department over withheld files.",
+      "title": "Iran threatens Gulf oil exports as Trump rejects deal",
+      "url": "https://www.perplexity.ai/page/iran-threatens-gulf-oil-export-5XigdnCsRnStJaN_xAzNnA",
+      "description": "Iranian Parliament Speaker Ghalibaf warned no one could export Gulf oil if the U.S. naval blockade continues in the nine-month war.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-02T17:10:05Z",
-      "sourceCount": "73 sources"
-    },
-    {
-      "title": "Study projects first US population decline amid immigration crackdown",
-      "url": "https://www.perplexity.ai/page/brookings-aei-study-projects-f-O01iqae5RYWRI_jU484YDA",
-      "description": "Net outflows of up to 890,000 immigrants would outweigh roughly 500,000 more births than deaths, decades ahead of CBO projections.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-01T14:20:14Z",
-      "sourceCount": "34 sources"
-    },
-    {
-      "title": "Iran's Guards vow to soon counter US naval blockade",
-      "url": "https://www.perplexity.ai/page/iran-s-guards-vow-to-soon-coun-fDKe_F2GQp.oxkyU.V_8Gg",
-      "description": "A Guards navy official said Tehran could target U.S. interests across the region, as Iran claimed three tankers hit mines near Hormuz.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-01T17:15:08Z",
-      "sourceCount": "43 sources"
-    },
-    {
-      "title": "Trump says US no longer seeking agreement with Iran",
-      "url": "https://www.perplexity.ai/page/trump-says-us-no-longer-seekin-gC0DQv05SXWeYhzJuzjaiQ",
-      "description": "Trump says Washington wants a lasting end to the war, not a short-term fix. He spoke hours after Qatar said it was working to restart talks.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-01T18:38:27Z",
-      "sourceCount": "41 sources"
+      "pubDate": "2026-12-02T11:30:39Z",
+      "sourceCount": "55 sources"
     },
     {
       "title": "Schumer beats Van Hollen to stay Senate Democratic leader",
@@ -721,6 +1090,33 @@
       "sourceCount": "59 sources"
     },
     {
+      "title": "Study projects first US population decline amid immigration crackdown",
+      "url": "https://www.perplexity.ai/page/brookings-aei-study-projects-f-O01iqae5RYWRI_jU484YDA",
+      "description": "Net outflows of up to 890,000 immigrants would outweigh roughly 500,000 more births than deaths, decades ahead of CBO projections.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-01T14:20:14Z",
+      "sourceCount": "34 sources"
+    },
+    {
+      "title": "Trump says US no longer seeking agreement with Iran",
+      "url": "https://www.perplexity.ai/page/trump-says-us-no-longer-seekin-gC0DQv05SXWeYhzJuzjaiQ",
+      "description": "Trump says Washington wants a lasting end to the war, not a short-term fix. He spoke hours after Qatar said it was working to restart talks.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-01T18:38:27Z",
+      "sourceCount": "41 sources"
+    },
+    {
+      "title": "Iran's Guards vow to soon counter US naval blockade",
+      "url": "https://www.perplexity.ai/page/iran-s-guards-vow-to-soon-coun-fDKe_F2GQp.oxkyU.V_8Gg",
+      "description": "A Guards navy official said Tehran could target U.S. interests across the region, as Iran claimed three tankers hit mines near Hormuz.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-01T17:15:08Z",
+      "sourceCount": "43 sources"
+    },
+    {
       "title": "Xi hosts Kim on first state visit, pledges closer ties",
       "url": "https://www.perplexity.ai/page/xi-hosts-kim-on-first-state-vi-q3.urhq5TP60D.ZgJysM4A",
       "description": "The first state visit by a North Korean leader since 1982 comes ahead of Xi's planned meeting with Trump in Miami.",
@@ -730,13 +1126,13 @@
       "sourceCount": "55 sources"
     },
     {
-      "title": "Iran threatens Gulf oil exports as Trump rejects deal",
-      "url": "https://www.perplexity.ai/page/iran-threatens-gulf-oil-export-5XigdnCsRnStJaN_xAzNnA",
-      "description": "Iranian Parliament Speaker Ghalibaf warned no one could export Gulf oil if the U.S. naval blockade continues in the nine-month war.",
+      "title": "UN report accuses Israel of war crimes in Lebanon",
+      "url": "https://www.perplexity.ai/page/un-report-accuses-israel-of-wa-nojmqsNOQy6F6uY3FQU7Ww",
+      "description": "The UN human rights office cited possible crimes against humanity and accused Hezbollah of war crimes; Israel dismissed the findings as biased.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-02T11:30:39Z",
-      "sourceCount": "55 sources"
+      "pubDate": "2026-12-01T11:11:38Z",
+      "sourceCount": "47 sources"
     },
     {
       "title": "Turkey says it's ready to give up S-400s for F-35 jets",
@@ -745,15 +1141,6 @@
       "source": "Perplexity",
       "topic": "top",
       "pubDate": "2026-12-01T11:26:19Z",
-      "sourceCount": "47 sources"
-    },
-    {
-      "title": "UN report accuses Israel of war crimes in Lebanon",
-      "url": "https://www.perplexity.ai/page/un-report-accuses-israel-of-wa-nojmqsNOQy6F6uY3FQU7Ww",
-      "description": "The UN human rights office cited possible crimes against humanity and accused Hezbollah of war crimes; Israel dismissed the findings as biased.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-01T11:11:38Z",
       "sourceCount": "47 sources"
     },
     {
@@ -953,415 +1340,451 @@
       "topic": "top",
       "pubDate": "2026-11-28T20:34:41Z",
       "sourceCount": "55 sources"
-    },
-    {
-      "title": "Magnitude 5.0 quake off Manhattan Beach jolts LA area",
-      "url": "https://www.perplexity.ai/page/magnitude-5-0-quake-off-manhat-Qal3HMnOSOuE6nJOGkS8iw",
-      "description": "The USGS revised the offshore temblor's magnitude twice before settling on 5.0, with no initial reports of injuries or tsunami danger.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T18:48:43Z",
-      "sourceCount": "51 sources"
-    },
-    {
-      "title": "Forecasters say super El Niño to flip to La Niña in 2027",
-      "url": "https://www.perplexity.ai/page/forecasters-say-super-el-nino-xVSLe04aQKuUwsUxjzkhPQ",
-      "description": "Models show the record-strength warming peaking around December, then collapsing through spring, as FAO and WFP flag new El Niño hunger hotspots.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T17:19:04Z",
-      "sourceCount": "48 sources"
-    },
-    {
-      "title": "Macy's 100th parade steps off after first storm delay",
-      "url": "https://www.perplexity.ai/page/macy-s-100th-parade-steps-off-6nQtXREgTteZfDx2jNaMHg",
-      "description": "A record 100 balloons and 1,000 clowns marched through Manhattan two days after a coastal storm forced the event's first weather postponement.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T16:19:13Z",
-      "sourceCount": "59 sources"
-    },
-    {
-      "title": "DOJ taps Blanche aides for high-profile cases, Post finds",
-      "url": "https://www.perplexity.ai/page/doj-taps-blanche-aides-for-hig-6ES93wBKTZih4PhPzmMu9A",
-      "description": "Political appointees are stepping into cases involving Trump's foes as staff departures mount, though the department denies leaning heavily on them.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T14:06:59Z",
-      "sourceCount": "55 sources"
-    },
-    {
-      "title": "Zelenskyy orders full destruction of Crimean Bridge",
-      "url": "https://www.perplexity.ai/page/zelenskyy-orders-full-destruct-vPnr4YNRSMGwTQ6TVuz4nQ",
-      "description": "Ukrainian forces are preparing new strikes after mid-November attacks collapsed a road span of Russia's only link to occupied Crimea, sources say.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T11:18:37Z",
-      "sourceCount": "37 sources"
-    },
-    {
-      "title": "US forces repelled drone swarm at RAF Lakenheath",
-      "url": "https://www.perplexity.ai/page/us-forces-repelled-drone-swarm-PipRgpDwSBOFjPqn_H9CzQ",
-      "description": "About six drones swarmed the Suffolk base on Nov. 13. Sources suspect links to Iran, and none of the drones were recovered.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T11:09:03Z",
-      "sourceCount": "59 sources"
-    },
-    {
-      "title": "Iran warns Iraq after Trump backs PM's smuggling crackdown",
-      "url": "https://www.perplexity.ai/page/iran-warns-iraq-after-trump-ba-8SaSTQrUS8i6QWAJ3q5Xgg",
-      "description": "Trump endorsed Prime Minister Ali al-Zaidi's drive to curb oil smuggling and disarm militias as Baghdad moves to seize Kurdish-run border crossings.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T14:05:09Z",
-      "sourceCount": "72 sources"
-    },
-    {
-      "title": "Putin pushes AI expansion as sanctions squeeze chip access",
-      "url": "https://www.perplexity.ai/page/putin-pushes-ai-expansion-as-s-SUMhvToSQaCuNxgC4PR2Ow",
-      "description": "At Moscow's AI Journey conference Nov. 26, Putin called for updating the national AI strategy through 2036 and backing sovereign models.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T00:58:28Z",
-      "sourceCount": "66 sources"
-    },
-    {
-      "title": "US military says it disabled ship running Iran blockade",
-      "url": "https://www.perplexity.ai/page/us-military-says-it-disabled-s-1T29t5r7T8iEma57syUUXw",
-      "description": "A U.S. aircraft struck the Palau-flagged Pacific Archer after it left Bandar Abbas, while an Iranian adviser vowed to break the embargo.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T19:49:29Z",
-      "sourceCount": "40 sources"
-    },
-    {
-      "title": "Half a dozen Trump officials now live on military bases",
-      "url": "https://www.perplexity.ai/page/half-a-dozen-trump-officials-n-d5MNa8BNTkSmf4p8jgcDmQ",
-      "description": "Treasury Secretary Scott Bessent is the latest to move after threats, and the Pentagon must now report to Congress on their housing costs.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-28T02:24:30Z",
-      "sourceCount": "88 sources"
-    },
-    {
-      "title": "Russian convoys bound for Libya turn back after sinking",
-      "url": "https://www.perplexity.ai/page/russian-convoys-bound-for-liby-Cmt08NlrQruVI.2a3LTFqg",
-      "description": "Officials told Reuters a frigate-escorted convoy reversed course after Ukrainian sea drones sank the corvette Merkury in Benghazi.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T18:17:49Z",
-      "sourceCount": "34 sources"
-    },
-    {
-      "title": "Dow notches best week since 2022 as AI stocks rebound",
-      "url": "https://www.perplexity.ai/page/dow-notches-best-week-since-20-tiSniYTbTl.3nyvGYkvSFQ",
-      "description": "Stocks closed higher in a shortened post-Thanksgiving session, with the Dow and S&P 500 posting big weekly gains after a turbulent stretch.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T18:15:52Z",
-      "sourceCount": "47 sources"
-    },
-    {
-      "title": "Trump says NATO allies now assisting US war on Iran",
-      "url": "https://www.perplexity.ai/page/trump-says-nato-allies-now-ass-_riwXBy2RIigA9.zo7IiCQ",
-      "description": "Trump offered no details on allied involvement, speaking a day after meeting NATO chief Mark Rutte at Mar-a-Lago in Florida.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T23:44:48Z",
-      "sourceCount": "93 sources"
-    },
-    {
-      "title": "Hackers breach US Air Force Cloud One platform",
-      "url": "https://www.perplexity.ai/page/hackers-breach-us-air-force-cl-WdWzIXwKSvGzQzVMKxKQBQ",
-      "description": "Intruders reached the multi-cloud hub's control plane, Reuters reports. US Cyber Command has been called in, and the Air Force has paused migrations and software updates.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T11:16:17Z",
-      "sourceCount": "55 sources"
-    },
-    {
-      "title": "US pressed Venezuela, Iraq to weigh OPEC exit, sources say",
-      "url": "https://www.perplexity.ai/page/us-pressed-venezuela-iraq-to-w-1wUQayRwQdG99Z3RB5QD9Q",
-      "description": "Washington also blocked Venezuela's annual OPEC dues payment, according to Reuters, as OPEC+ ministers prepare to meet Sunday on output policy.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T11:14:44Z",
-      "sourceCount": "45 sources"
-    },
-    {
-      "title": "Russian envoy says nuclear war with NATO inching closer",
-      "url": "https://www.perplexity.ai/page/russian-envoy-says-nuclear-war-K1lZFCcrSO6bbsRUmCBN9g",
-      "description": "Russia's OSCE envoy Dmitry Polyansky accused NATO members of joining drone attacks on Russian ships in the Baltic Sea.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T02:43:50Z",
-      "sourceCount": "43 sources"
-    },
-    {
-      "title": "Iranian figures blame Ukraine for deadly Kuwait strike",
-      "url": "https://www.perplexity.ai/page/iranian-figures-blame-ukraine-TWotX4rrRoGSOO7_npNcuQ",
-      "description": "Kuwait and Italy blame Tehran for the attack that killed two Italian technicians. The Iranian figures offered no evidence implicating Kyiv.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-27T02:19:34Z",
-      "sourceCount": "50 sources"
-    },
-    {
-      "title": "Trump says he urged Putin to halt aggression in Europe",
-      "url": "https://www.perplexity.ai/page/trump-says-he-urged-putin-to-h-XaQGoP_FQXiNmXcAFaO5kQ",
-      "description": "Trump's post followed a joint statement with NATO chief Mark Rutte urging Russia to avoid actions that widen the Ukraine war.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-26T17:12:19Z",
-      "sourceCount": "35 sources"
-    },
-    {
-      "title": "IISS warns Russian sabotage in Europe risks mass casualties",
-      "url": "https://www.perplexity.ai/page/iiss-warns-russian-sabotage-in-DUbu2RdpSIaw4bHrVZOdRA",
-      "description": "A London think tank says incidents involving explosives and arson roughly doubled over the past year, with Germany and Poland hit hardest.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-26T17:15:33Z",
-      "sourceCount": "64 sources"
-    },
-    {
-      "title": "Iran rations power, cuts bread subsidies under US blockade",
-      "url": "https://www.perplexity.ai/page/iran-rations-power-cuts-bread-eEj7OAaWQUKfoJYEiDWb7w",
-      "description": "President Masoud Pezeshkian told state television \"we have no money\" as a U.S. naval blockade and months of war drain Iran's finances.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-26T11:05:10Z",
-      "sourceCount": "31 sources"
-    },
-    {
-      "title": "Trump calls pre-election GDP data fake, demands investigation",
-      "url": "https://www.perplexity.ai/page/trump-calls-pre-election-gdp-d-t6UboxFpQMKWdjboXwsZ.w",
-      "description": "Trump alleged without evidence that a routine revision lifting third-quarter growth to 4.3% from 3.4% exposed a deliberate pre-election undercount.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-26T15:23:55Z",
-      "sourceCount": "72 sources"
-    },
-    {
-      "title": "UK net migration falls to 77,000, lowest since 1997",
-      "url": "https://www.perplexity.ai/page/uk-net-migration-falls-to-7700-S9nRohjrT1aOqNLCoZk7kA",
-      "description": "ONS provisional figures show net migration more than halved in a year, driven by fewer non-EU arrivals for work and study.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-26T10:24:38Z",
-      "sourceCount": "28 sources"
-    },
-    {
-      "title": "France defends Ukraine's Libya strikes as Italy objects",
-      "url": "https://www.perplexity.ai/page/france-defends-ukraine-s-libya-pXXj1aU.S2mBxbz2kkxWMg",
-      "description": "Foreign Minister Jean-Noel Barrot cited Kyiv's right to self-defense, while Italy's Antonio Tajani said the strikes near Benghazi violated Libya's sovereignty.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-26T07:31:09Z",
-      "sourceCount": "69 sources"
-    },
-    {
-      "title": "NATO allies expect US to delay Europe troop cut decision",
-      "url": "https://www.perplexity.ai/page/nato-allies-expect-us-to-delay-0dItX8i9SLm5RiDaiWg_nQ",
-      "description": "Allies now expect cuts of about 5,000 troops, mostly in Germany, as the Trump administration focuses on Ukraine peace talks, Bloomberg reports.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-26T07:23:42Z",
-      "sourceCount": "49 sources"
-    },
-    {
-      "title": "Kim urges wider tactical nuclear deployment on site tour",
-      "url": "https://www.perplexity.ai/page/kim-urges-wider-tactical-nucle-nqlG8Pt3TY2RzVy71uMrQw",
-      "description": "Touring nuclear material factories and a weapons institute, Kim called North Korea's nuclear status \"absolutely inviolable,\" according to state media KCNA.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-26T01:41:51Z",
-      "sourceCount": "54 sources"
-    },
-    {
-      "title": "Kushner says Putin showed restraint, vowed not to use nuclear weapons",
-      "url": "https://www.perplexity.ai/page/kushner-says-putin-vowed-not-t-WeDU3EKnRNqoMd1c94fADw",
-      "description": "In a podcast interview, the White House envoy called Putin a \"grandmaster of politics\" and said territorial talks on Ukraine are deadlocked.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T23:19:24Z",
-      "sourceCount": "23 sources"
-    },
-    {
-      "title": "Judge upholds Mamdani's rent freeze, tosses landlord suit",
-      "url": "https://www.perplexity.ai/page/judge-upholds-mamdani-s-rent-f-QJ2e_ijrSsK4L2MvoXn2tA",
-      "description": "Justice Brendan Lantry found the Rent Guidelines Board acted rationally, though he called Mamdani's campaign freeze pledge \"reckless and irresponsible.\"",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T21:38:41Z",
-      "sourceCount": "27 sources"
-    },
-    {
-      "title": "Democrats demand AI curbs over unreleased model fears",
-      "url": "https://www.perplexity.ai/page/democrats-demand-ai-curbs-over-4MW4Du6DTHeECzbdoX9z5w",
-      "description": "Sens. Kelly, Schatz and Van Hollen, joined by Sanders, urged swift guardrails after insiders doubted labs can safely control unreleased systems.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T21:33:51Z",
-      "sourceCount": "51 sources"
-    },
-    {
-      "title": "Finland, Norway used oligarch to reach Putin, WSJ says",
-      "url": "https://www.perplexity.ai/page/finland-norway-used-oligarch-t-0ePRu23GREK5IUMQTSSNfw",
-      "description": "Stubb and Støre sought to ease Kremlin fears of a NATO blockade in the Baltic Sea before their Oct. 27 call with Putin.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T19:50:26Z",
-      "sourceCount": "36 sources"
-    },
-    {
-      "title": "EU, China reject US overcapacity claims behind new tariffs",
-      "url": "https://www.perplexity.ai/page/eu-china-reject-us-overcapacit-4atSv8HKSvq0OPdi.TYSOw",
-      "description": "Trade Representative Greer proposed Section 301 duties on 14 economies, including 15% on EU goods and up to 20% on Chinese imports.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T18:13:52Z",
-      "sourceCount": "55 sources"
-    },
-    {
-      "title": "FCC clears SpaceX for 1 million orbital data centers",
-      "url": "https://www.perplexity.ai/page/fcc-clears-spacex-for-1-millio-N2HQD7wWSaGYsq88LaAJoA",
-      "description": "The FCC approved SpaceX's Starmind constellation, which the agency says will help meet fast-growing demand for AI computing power.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T17:14:29Z",
-      "sourceCount": "103 sources"
-    },
-    {
-      "title": "Poland to create no-fly zone along Ukraine border",
-      "url": "https://www.perplexity.ai/page/poland-to-create-no-fly-zone-a-wfEYgkYNTDGk2MV0dZUFzA",
-      "description": "Deputy Defense Minister Cezary Tomczyk said the ordinance should take effect around year's end, after Russian missile and drone incursions.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T16:19:47Z",
-      "sourceCount": "46 sources"
-    },
-    {
-      "title": "Army detonates lead azide stockpile in Iowa despite outcry",
-      "url": "https://www.perplexity.ai/page/army-detonates-lead-azide-stoc-HqfIXUzrQFWw9wRl3_SKCg",
-      "description": "The controlled blast near Middletown destroyed the nation's entire stock of the degraded explosive after a court cleared the EPA's emergency permit.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T15:20:39Z",
-      "sourceCount": "47 sources"
-    },
-    {
-      "title": "Macron vows to halt EU budget talks without December deal",
-      "url": "https://www.perplexity.ai/page/macron-vows-to-halt-eu-budget-.X.w1XcFSjiZjN1NYVWdYw",
-      "description": "The warning came a day before a Brussels summit, as France rejects proposed cuts to farm aid in the EU's 2028–2034 budget.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T14:34:26Z",
-      "sourceCount": "43 sources"
-    },
-    {
-      "title": "Alice Huang-linked firms used $270M AI servers for loans",
-      "url": "https://www.perplexity.ai/page/alice-huang-linked-firms-used-0FlH_s6PQsyNtlwZ8H37kA",
-      "description": "Chinese central-bank filings reviewed by Reuters show firms tied to her family leased or pledged the hardware, days after Washington blacklisted Megaspeed.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T14:14:51Z",
-      "sourceCount": "49 sources"
-    },
-    {
-      "title": "Fed's preferred inflation gauge climbs to 3.8% in October",
-      "url": "https://www.perplexity.ai/page/fed-s-preferred-inflation-gaug-Raz2L1FhTlOHoLFC5cE8mQ",
-      "description": "Core PCE rose to 3.3%, above forecasts, strengthening expectations of a rate hike at the Federal Reserve's Dec. 8–9 meeting.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T14:06:25Z",
-      "sourceCount": "48 sources"
-    },
-    {
-      "title": "US shelves Russia business lure in Ukraine talks, FT says",
-      "url": "https://www.perplexity.ai/page/us-shelves-russia-business-lur-R2pUqMFwT1iW4IL7.T276A",
-      "description": "Envoys Kushner and Witkoff told Europeans corporate partnerships are no longer central after Moscow showed little interest; a US official disputed it.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T11:15:58Z",
-      "sourceCount": "33 sources"
-    },
-    {
-      "title": "Trump approves disaster declaration for Florida flooding",
-      "url": "https://www.perplexity.ai/page/trump-approves-disaster-declar-W9a9sRxkSvyuSswHOdyLdg",
-      "description": "Federal aid will help residents in six counties as National Guard troops clear flooded Hollywood homes and Lake Monroe nears its crest.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T11:04:34Z",
-      "sourceCount": "31 sources"
-    },
-    {
-      "title": "US proposes tariffs up to 20% on China, EU, 12 others",
-      "url": "https://www.perplexity.ai/page/us-proposes-tariffs-up-to-20-o-zyRgy3CjS6an1wMNqQKtmQ",
-      "description": "The USTR wrapped up its excess-capacity probe for 14 economies. The duties could take effect as early as January, after public hearings.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-25T11:04:15Z",
-      "sourceCount": "83 sources"
-    },
-    {
-      "title": "US jury convicts Huawei of bank fraud, trade secret theft",
-      "url": "https://www.perplexity.ai/page/us-jury-convicts-huawei-of-ban-maswf269RlCvvfhtb.rUXQ",
-      "description": "A Brooklyn federal jury found the Chinese tech giant guilty on 10 of 12 counts but acquitted it of racketeering conspiracy.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-24T20:44:53Z",
-      "sourceCount": "16 sources"
-    },
-    {
-      "title": "CIA, ODNI hit by breach of open-source intel network",
-      "url": "https://www.perplexity.ai/page/cia-odni-hit-by-breach-of-open-Btg72NCdRtmaYnCOXgIhZQ",
-      "description": "The intrusion exposed some unclassified information on an open-source analysis platform. Officials say classified systems were not affected, and the attacker remains unknown.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-24T20:12:29Z",
-      "sourceCount": "10 sources"
-    },
-    {
-      "title": "Trump aides debate targeting Iran's leaders, NBC reports",
-      "url": "https://www.perplexity.ai/page/trump-aides-debate-targeting-i-xrBV53JeQ9Ks51vi3D.Nqw",
-      "description": "Supporters say striking Iran's leadership could end the nearly nine-month war. Critics warn it could embolden remaining hardliners and endanger U.S. officials.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-24T17:16:04Z",
-      "sourceCount": "11 sources"
-    },
-    {
-      "title": "US consumer confidence jumps to 103.3 after midterms",
-      "url": "https://www.perplexity.ai/page/us-consumer-confidence-jumps-t-vYdMcrtRQ8eAj8L92ot5fg",
-      "description": "The Conference Board's index beat forecasts and returned to levels last seen in January 2025 as job optimism grew and gas prices fell.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-24T15:25:08Z",
-      "sourceCount": "21 sources"
-    },
-    {
-      "title": "Zelenskyy confirms drone strike on Russian ship in Gulf of Finland",
-      "url": "https://www.perplexity.ai/page/zelenskyy-confirms-ukraine-dro-cvq6qAsqSDOU_dGe4UHVuA",
-      "description": "He called cargo vessel Sparta II a legitimate target, claiming it carried weapons, ending Kyiv's silence on the Gulf of Finland attack.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-11-24T14:23:15Z",
-      "sourceCount": "13 sources"
     }
   ],
-  "cached_at": "2026-12-09T13:31:53Z",
+  "cached_at": "2026-12-12T18:49:33Z",
   "topics": {
     "top": [
       {
-        "title": "Trump aide Harp emailed Fed governors demanding rate cuts",
-        "url": "https://www.perplexity.ai/page/trump-aide-harp-emailed-fed-go-uLMLReTtQ5GoMugw9fgHew",
-        "description": "The Saturday message reached governors days before the Fed's policy meeting, where economists forecast a quarter-point hike Wednesday despite White House pressure.",
+        "title": "Senate passes stopgap bill, averting government shutdown",
+        "url": "https://www.perplexity.ai/page/senate-passes-stopgap-bill-ave-Vg.ZxNmJT3.6aZqTOnK0vA",
+        "description": "The 82-14 vote sends Trump a bill funding most agencies through March 19, after Sen. Rick Scott dropped a daylight saving hold.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-09T03:46:29Z",
-        "sourceCount": "47 sources"
+        "pubDate": "2026-12-12T02:13:13Z",
+        "sourceCount": "46 sources"
+      },
+      {
+        "title": "DOJ withdraws 1988 memo backing census count of migrants",
+        "url": "https://www.perplexity.ai/page/doj-withdraws-1988-memo-backin-8MjcL1nTRFai6iKjuIYY7w",
+        "description": "The Office of Legal Counsel's move removes an internal legal hurdle to excluding immigrants without legal status from 2030 House apportionment.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T23:34:47Z",
+        "sourceCount": "41 sources"
+      },
+      {
+        "title": "Commerce insiders say Huang's clout slowed Nvidia probes",
+        "url": "https://www.perplexity.ai/page/commerce-insiders-say-huang-s-bsh4aKg7QXKLxU0tubF2Og",
+        "description": "Insiders told CBS News that Commerce Secretary Lutnick and Undersecretary Kessler became bottlenecks, leaving dozens of chip smuggling cases stalled.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-12T01:36:35Z",
+        "sourceCount": "59 sources"
+      },
+      {
+        "title": "Takaichi unveils record ¥66.3 trillion defense plan",
+        "url": "https://www.perplexity.ai/page/takaichi-unveils-record-y-66-3-CRnb6DmoRMCRL8UNoMf67A",
+        "description": "The five-year plan from fiscal 2027 marks a roughly 50% jump but falls short of Washington's push for allies to spend more.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T17:29:08Z",
+        "sourceCount": "60 sources"
+      },
+      {
+        "title": "Supreme Court to hear Trump's US attorney appointment cases",
+        "url": "https://www.perplexity.ai/page/supreme-court-to-hear-trump-s-k6MQr5O5SM2qKgyyJGFv3g",
+        "description": "The justices will review lower-court rulings that disqualified Trump's unconfirmed picks to lead federal prosecutors' offices in Nevada and northern New York.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T22:19:25Z",
+        "sourceCount": "33 sources"
+      },
+      {
+        "title": "States extend ACA deadlines as vendor outage persists",
+        "url": "https://www.perplexity.ai/page/states-extend-aca-deadlines-as-8Atf9femQqOaLkmyudC52A",
+        "description": "Nine state-run marketplaces using vendor Vimo stayed offline Friday, days before Dec. 15 cutoffs, as officials probed a possible cyberattack.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-12T00:07:37Z",
+        "sourceCount": "108 sources"
+      },
+      {
+        "title": "Ukraine strikes Novatek refinery at Russia's Ust-Luga port",
+        "url": "https://www.perplexity.ai/page/ukraine-strikes-novatek-refine-l7N1puOISTaByMWbdZYOow",
+        "description": "The overnight drone attack sparked a fire at a key Baltic export hub, which Leningrad Governor Drozdenko said was later extinguished.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T16:48:58Z",
+        "sourceCount": "60 sources"
+      },
+      {
+        "title": "Trump holds Saudi nuclear deal over Israel ties, WSJ says",
+        "url": "https://www.perplexity.ai/page/trump-holds-saudi-nuclear-deal-C3kxAs3TRkOotLC.vHXHmA",
+        "description": "A senior U.S. official says the pact, set to take effect Monday, won't be finalized until Riyadh joins the Abraham Accords.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T21:38:11Z",
+        "sourceCount": "54 sources"
+      },
+      {
+        "title": "State Department rejects report on Rubio's 2027 exit",
+        "url": "https://www.perplexity.ai/page/state-department-rejects-repor-hRC2qLPUToG.ihFsGBbZlQ",
+        "description": "ABC News reported Rubio's 2027 schedule allows a possible early departure for a 2028 bid. A top department official called it \"baseless speculation.\"",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T20:50:29Z",
+        "sourceCount": "49 sources"
+      },
+      {
+        "title": "Maryland declares emergency over AI-driven cyberattacks",
+        "url": "https://www.perplexity.ai/page/maryland-declares-emergency-ov-lbJZrQzgS8OiHxN_9BBxXg",
+        "description": "Gov. Wes Moore is the first governor to take emergency action after attacks on state unemployment portals knocked Maryland's system offline.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T20:14:08Z",
+        "sourceCount": "51 sources"
+      },
+      {
+        "title": "Appeals court bars Hegseth from punishing Sen. Mark Kelly",
+        "url": "https://www.perplexity.ai/page/appeals-court-bars-hegseth-fro-H4Z0d8VOTbm5spA1HL9AsQ",
+        "description": "A divided D.C. Circuit panel upheld an injunction, finding Kelly's video urging troops to refuse illegal orders was likely protected speech.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T16:11:53Z",
+        "sourceCount": "57 sources"
+      },
+      {
+        "title": "FBI emails show White House edited DOJ Epstein memo",
+        "url": "https://www.perplexity.ai/page/fbi-emails-show-white-house-ed-psf5sgEfTKyXczN7xA8uGQ",
+        "description": "Aide Taylor Budowich suggested edits to the July 2025 statement, which dropped a planned link to more Epstein documents and photos.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T16:29:22Z",
+        "sourceCount": "64 sources"
+      },
+      {
+        "title": "Kyiv car bomb kills Brig. Gen. Sirchenko, three others",
+        "url": "https://www.perplexity.ai/page/kyiv-car-bomb-kills-brig-gen-s-bURqzupwTCyddWXpIsjYNQ",
+        "description": "Prosecutors classified Friday's blast near Sophia Square as a terrorist act, and the SBU blamed Russia's policy of destabilizing Ukraine.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T14:22:56Z",
+        "sourceCount": "38 sources"
+      },
+      {
+        "title": "Trump to host G20 at Doral resort amid ethics scrutiny",
+        "url": "https://www.perplexity.ai/page/trump-to-host-g20-at-doral-res-8_lfb7L6T9e24LOveD1kxw",
+        "description": "The Dec. 14-15 summit will bring world leaders to Trump's Miami-area golf club, which the White House says is hosting at cost.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T14:06:07Z",
+        "sourceCount": "66 sources"
+      },
+      {
+        "title": "US presses Cuban leaders to take exile in Turkey or face invasion",
+        "url": "https://www.perplexity.ai/page/us-presses-cuban-leaders-to-ta-8ZaAVyF3QoqM7DCkMkIIEQ",
+        "description": "U.S. officials signaled refusal could prompt a raid like January's capture of Venezuela's Maduro, according to The New York Times.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T11:33:54Z",
+        "sourceCount": "56 sources"
+      },
+      {
+        "title": "Putin admits fuel shortage, says it won't turn critical",
+        "url": "https://www.perplexity.ai/page/putin-admits-fuel-shortage-say-qs3uBKDYSTe5SKhTzGuJPg",
+        "description": "At his annual news conference, Putin tied the shortfall to Ukrainian refinery strikes and said Russia is importing fuel while repairing damaged plants.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T00:24:46Z",
+        "sourceCount": "46 sources"
+      },
+      {
+        "title": "Mississippi gives final OK to GOP-leaning legislative maps",
+        "url": "https://www.perplexity.ai/page/mississippi-gives-final-ok-to-J0oxyR9mR52oQp31h0N0xA",
+        "description": "Each chamber approved the other's plan, shifting three Democratic-held seats apiece toward Republicans as Democrats warn of Black vote dilution.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T17:25:47Z",
+        "sourceCount": "51 sources"
+      },
+      {
+        "title": "China confirms Xi to attend G20 summit in Miami",
+        "url": "https://www.perplexity.ai/page/china-confirms-xi-to-attend-g2-invPseK7QXGUbqnJBaa5VA",
+        "description": "Xi is set to meet Trump for a fourth time this year as Beijing sidesteps Trump's claim of a trade truce extension.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-11T11:05:42Z",
+        "sourceCount": "34 sources"
+      },
+      {
+        "title": "Dow suffers worst CPI day in four years on AI, Fed fears",
+        "url": "https://www.perplexity.ai/page/dow-suffers-worst-cpi-day-in-f-V57HpLjURqeLSp74Ebqd6Q",
+        "description": "All 11 S&P 500 sectors fell as November inflation held at 3.7%, a day after the Fed hiked rates and signaled more.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T21:59:22Z",
+        "sourceCount": "44 sources"
+      },
+      {
+        "title": "Eisenkot ousts Netanyahu, becomes Israel's prime minister",
+        "url": "https://www.perplexity.ai/page/eisenkot-ousts-netanyahu-becom-veanfxAyTaCdj2desp7kaQ",
+        "description": "The Knesset approved Eisenkot's minority coalition 58-50 on Thursday, ending Netanyahu's government after weeks of talks following the October 27 election.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T20:35:42Z",
+        "sourceCount": "65 sources"
+      },
+      {
+        "title": "House votes fourth time to curb Trump's Iran war powers",
+        "url": "https://www.perplexity.ai/page/house-votes-fourth-time-to-cur-DAEQ5sQuQ56TQWt4DYyt3w",
+        "description": "Four Republicans joined Democrats in the first vote since the GOP's midterm losses, which were widely linked to public frustration over the war.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T23:23:16Z",
+        "sourceCount": "34 sources"
+      },
+      {
+        "title": "California OKs record coastal permits amid El Niño surf",
+        "url": "https://www.perplexity.ai/page/coastal-commission-oks-record-W8TC.RzSRQKtqxAFefMpdw",
+        "description": "Regulators have approved 99 emergency permits in 2026, more than double a typical year, letting owners pile boulders with little review.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T18:36:05Z",
+        "sourceCount": "51 sources"
+      },
+      {
+        "title": "Canada creates foreign spy service for trade, diplomacy",
+        "url": "https://www.perplexity.ai/page/canada-creates-foreign-spy-ser-Vd.XVu8aQUWUsqxBtB4GNg",
+        "description": "Prime Minister Mark Carney unveiled a national intelligence strategy, making Canada no longer the only G7 country without dedicated foreign human intelligence.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T17:11:58Z",
+        "sourceCount": "27 sources"
+      },
+      {
+        "title": "Trump signs crime order, urges life terms for juveniles",
+        "url": "https://www.perplexity.ai/page/trump-signs-crime-order-urges-hIDS56ExTU29yeHfW3UKJw",
+        "description": "Trump cited a Chinese immigrant chef's fatal subway beating as the order tasks the Justice Department with drafting model state crime laws.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T18:36:06Z",
+        "sourceCount": "33 sources"
+      },
+      {
+        "title": "Foreign adversary breached US Cyber Command, sources say",
+        "url": "https://www.perplexity.ai/page/foreign-adversary-breached-us-CO9d_bImR7SsDPGMiftDcQ",
+        "description": "Hackers breached two internal Cyber Command networks as Pentagon disconnected several software factories from the internet amid a wave of federal intrusions.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T17:02:34Z",
+        "sourceCount": "71 sources"
+      },
+      {
+        "title": "Mangione loses double jeopardy bid in state murder case",
+        "url": "https://www.perplexity.ai/page/mangione-loses-double-jeopardy-_3NEOJVbQP6VwuebuGL8kw",
+        "description": "Justice Gregory Carro is moving toward a Feb. 9 trial despite Mangione's federal guilty plea. Defense lawyers say they will appeal.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T15:13:22Z",
+        "sourceCount": "49 sources"
+      },
+      {
+        "title": "Trump says US will extend China trade truce before Xi talks",
+        "url": "https://www.perplexity.ai/page/trump-says-us-will-extend-chin-4jfrbKVRSR.MHtPOv8XpRg",
+        "description": "Trump gave no timeframe for extending the pause, which expires Jan. 10, ahead of meeting Xi at next week's G20 in Miami.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T16:11:36Z",
+        "sourceCount": "39 sources"
+      },
+      {
+        "title": "Blanche confirms FBI chief Patel's unannounced Moscow trip",
+        "url": "https://www.perplexity.ai/page/blanche-confirms-fbi-chief-pat-peVMMlGrRxyYFB796SXssA",
+        "description": "The attorney general said the Dec. 6-8 visit, the first by an FBI director since 2013, focused on cybersecurity and counterterrorism cooperation.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T14:10:16Z",
+        "sourceCount": "92 sources"
+      },
+      {
+        "title": "US consumer prices fall in November, first drop since June",
+        "url": "https://www.perplexity.ai/page/us-consumer-prices-fall-in-nov-vcYWjy7yTx2gm12khvve0Q",
+        "description": "Cheaper gasoline pushed the CPI down 0.1%, but annual inflation held at 3.7%, a day after the Fed raised rates again.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T13:49:44Z",
+        "sourceCount": "54 sources"
+      },
+      {
+        "title": "Putin vows Donetsk capture, touts nuclear edge over NATO",
+        "url": "https://www.perplexity.ai/page/putin-vows-donetsk-capture-tou-_5svTV0MSt.NILggug1MQg",
+        "description": "At his annual news conference, Russia's president claimed battlefield momentum but declined to offer a timeline for ending the nearly five-year war.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T11:13:24Z",
+        "sourceCount": "38 sources"
+      },
+      {
+        "title": "Mamdani, NYC Council strike deal on Amazon delivery bill",
+        "url": "https://www.perplexity.ai/page/mamdani-nyc-council-strike-dea-wEtkY4rQRTeBxARG3WVg3A",
+        "description": "Revised bill drops a direct-hiring mandate but bars Amazon from controlling contractor drivers; a council vote is scheduled Dec. 17.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T11:12:11Z",
+        "sourceCount": "48 sources"
+      },
+      {
+        "title": "Raskin says FBI hack hit 100,000, accuses Patel of cover-up",
+        "url": "https://www.perplexity.ai/page/raskin-says-fbi-hack-hit-10000-HbzEgUlhR3ORjLCApit5yA",
+        "description": "The House Judiciary Democrat says stolen files include clearance records on White House staff and judges, and he demanded Patel testify.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T11:08:55Z",
+        "sourceCount": "29 sources"
+      },
+      {
+        "title": "Trump rules out Iran troop pullout as funding talks stall",
+        "url": "https://www.perplexity.ai/page/trump-rules-out-iran-troop-pul-oY_ytcVnRWW.nX_t4RSAxQ",
+        "description": "Trump said U.S. forces are \"winning\" against Iran as Senate Democrats blocked a year-end bill ahead of Friday's shutdown deadline.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T02:40:16Z",
+        "sourceCount": "42 sources"
+      },
+      {
+        "title": "Senate Democrats block Thune's year-end funding megabill",
+        "url": "https://www.perplexity.ai/page/senate-democrats-block-thune-s-C43RMLjwRbyj2wKzIxrbVA",
+        "description": "The 45-50 procedural vote came hours after the House passed a narrower stopgap, with federal funding set to expire Friday night.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T00:31:07Z",
+        "sourceCount": "30 sources"
+      },
+      {
+        "title": "Blanche offers Mamdani federal agents for NYC subways",
+        "url": "https://www.perplexity.ai/page/blanche-offers-mamdani-federal-7YJVqMOmRPChjdqqem_qwA",
+        "description": "The letter followed chef Jacky Liang's fatal beating. It came after Mamdani said he told Trump the city needs no federal troops.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T23:20:16Z",
+        "sourceCount": "39 sources"
+      },
+      {
+        "title": "Email shows CENTCOM chief warned of weak Iran postwar plan",
+        "url": "https://www.perplexity.ai/page/email-shows-centcom-chief-warn-fd.kfUJyTrKt8a942HSuVg",
+        "description": "Adm. Brad Cooper's Feb. 15 email warned skipping postwar planning risked a failed state or a more radical Iranian regime.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-10T00:33:45Z",
+        "sourceCount": "48 sources"
+      },
+      {
+        "title": "Carney proposes global tech stability council on AI threats",
+        "url": "https://www.perplexity.ai/page/carney-proposes-global-tech-st-svy8W6mSTu6ej0Cf0pGWSg",
+        "description": "Addressing the House of Commons, Carney said the body would mirror the Financial Stability Board he chaired, after cyberattacks hit federal departments.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T22:07:23Z",
+        "sourceCount": "50 sources"
+      },
+      {
+        "title": "Watchdog finds Bessent, Lutnick, Noem broke Hatch Act",
+        "url": "https://www.perplexity.ai/page/watchdog-finds-bessent-lutnick-sxeq1CcDS2eQjJ61jXqLSw",
+        "description": "The Office of Special Counsel said the officials improperly campaigned against Zohran Mamdani, but any discipline is up to President Trump.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T23:30:28Z",
+        "sourceCount": "37 sources"
+      },
+      {
+        "title": "House passes Steil stock trading ban, rejects Luna bill",
+        "url": "https://www.perplexity.ai/page/house-passes-steil-stock-tradi-Ybdm81AmQZOLie0WTvnpTA",
+        "description": "The narrower GOP bill bars members of Congress, the president and justices from buying new stocks but faces steep Senate odds.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T22:53:41Z",
+        "sourceCount": "35 sources"
+      },
+      {
+        "title": "Nvidia files delayed 10-Q, beating final SEC deadline",
+        "url": "https://www.perplexity.ai/page/nvidia-files-delayed-10-q-beat-CX9shNT.TySFejs5KeFgPQ",
+        "description": "The filing avoids a Nasdaq delinquency notice after Nvidia disclosed material control weaknesses tied to personal relationships senior management didn't disclose.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T21:59:49Z",
+        "sourceCount": "51 sources"
+      },
+      {
+        "title": "Trump admin ends American Bar Association's law school accreditor role",
+        "url": "https://www.perplexity.ai/page/education-department-ends-aba-HpAvMYTQQbKERWjjvtcAyw",
+        "description": "Under Secretary Nicholas Kent cited the ABA council's lack of independence, ending its 74-year run; affected schools get 18 months to switch.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T23:05:14Z",
+        "sourceCount": "36 sources"
+      },
+      {
+        "title": "New lawsuits accuse Cesar Chavez of abusing young girls",
+        "url": "https://www.perplexity.ai/page/new-lawsuits-accuse-cesar-chav-WRnOU.bvSnKhbKpFuVrkiw",
+        "description": "Two women allege the late UFW co-founder abused them as children at his compound near Bakersfield during the 1980s.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T21:10:38Z",
+        "sourceCount": "43 sources"
+      },
+      {
+        "title": "Warren seeks new AI regulator, jail time for executives",
+        "url": "https://www.perplexity.ai/page/warren-seeks-new-ai-regulator-OAq.x25nQLSG9xae6Goskw",
+        "description": "In a Council on Foreign Relations address, the incoming Senate Banking chair cites Nvidia's Jensen Huang as proof AI can't police itself.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T20:59:14Z",
+        "sourceCount": "46 sources"
+      },
+      {
+        "title": "Trump says Fed trying to 'kill' economy after rate hike",
+        "url": "https://www.perplexity.ai/page/trump-says-fed-trying-to-kill-60vVikRpQE2DU2jbvTgYYQ",
+        "description": "The FOMC voted 12-0 to raise rates a quarter point to 4%-4.25%, its second hike in three months, and signaled more in 2027.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T21:49:05Z",
+        "sourceCount": "50 sources"
+      },
+      {
+        "title": "COVID grows in 46 states as Perijove variant spreads",
+        "url": "https://www.perplexity.ai/page/covid-grows-in-46-states-as-pe-2G6rijoBQJyAMiY1BwtduA",
+        "description": "The PJ.2.1 strain made up about one in five sequenced U.S. samples, according to the CDC, though hospitalizations remain low.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T15:36:10Z",
+        "sourceCount": "41 sources"
+      },
+      {
+        "title": "NYT finds key records missing from DOJ Epstein release",
+        "url": "https://www.perplexity.ai/page/nyt-finds-key-records-missing-KupkIZs.RDi.RUD0Mfaifw",
+        "description": "The gaps include FBI interview notes, a Trump tip, DEA probe records and Bannon footage. The DOJ says it followed the law.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T14:18:24Z",
+        "sourceCount": "26 sources"
+      },
+      {
+        "title": "Fed raises rates a quarter point despite Trump pressure",
+        "url": "https://www.perplexity.ai/page/fed-raises-rates-a-quarter-poi-fii4PkWhTpuf3CAbSgWvvQ",
+        "description": "The FOMC voted 12-0 to lift the federal funds rate to 4%-4.25%, its second hike this year, citing elevated inflation.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T19:14:55Z",
+        "sourceCount": "51 sources"
+      },
+      {
+        "title": "Rubio calls Zelenskiy 'ungrateful' over Trump remarks",
+        "url": "https://www.perplexity.ai/page/rubio-calls-zelenskiy-ungratef-A3oczBc8QaG1CWv7HGALKw",
+        "description": "The secretary of state said Ukraine would not exist without U.S. support after Zelenskiy told Politico Trump doesn't want Kyiv to win.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T18:20:53Z",
+        "sourceCount": "54 sources"
+      },
+      {
+        "title": "Diplomats decry deportation push before Supreme Court case",
+        "url": "https://www.perplexity.ai/page/diplomats-decry-deportation-pu-gJw8ZqfvRoOvXnzI_51JRg",
+        "description": "State Department officials say embassies face mounting pressure to secure third-country deportee deals ahead of Supreme Court arguments Wednesday on the policy.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T13:22:24Z",
+        "sourceCount": "27 sources"
       },
       {
         "title": "Pelosi urges bold change in final House floor speech",
@@ -1373,15 +1796,6 @@
         "sourceCount": "51 sources"
       },
       {
-        "title": "Lithuania backs Polish plan to intercept Russian missiles",
-        "url": "https://www.perplexity.ai/page/lithuania-backs-polish-plan-to-G5Go.H0LQCeF1.fEWUMchg",
-        "description": "Presidential adviser Deividas Matulionis called the NATO interceptions defensive, though Poland ruled out acting alone and allies remain divided.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-09T00:54:17Z",
-        "sourceCount": "42 sources"
-      },
-      {
         "title": "Senate blocks bid to halt Trump's Saudi nuclear deal",
         "url": "https://www.perplexity.ai/page/senate-blocks-bid-to-halt-trum-0l45W_3eSW2WdLYshJJ.1Q",
         "description": "The narrow vote clears a path for the 30-year civilian nuclear pact to take effect this month, despite Democrats' proliferation concerns.",
@@ -1389,6 +1803,15 @@
         "topic": "top",
         "pubDate": "2026-12-09T00:59:10Z",
         "sourceCount": "32 sources"
+      },
+      {
+        "title": "Lithuania backs Polish plan to intercept Russian missiles",
+        "url": "https://www.perplexity.ai/page/lithuania-backs-polish-plan-to-G5Go.H0LQCeF1.fEWUMchg",
+        "description": "Presidential adviser Deividas Matulionis called the NATO interceptions defensive, though Poland ruled out acting alone and allies remain divided.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-09T00:54:17Z",
+        "sourceCount": "42 sources"
       },
       {
         "title": "Judge leans toward keeping East Potomac golf course open",
@@ -1409,15 +1832,6 @@
         "sourceCount": "19 sources"
       },
       {
-        "title": "Projectile hits Riyadh's Kingdom Tower after Houthi warning",
-        "url": "https://www.perplexity.ai/page/projectile-hits-riyadh-s-kingd-Na4ZaCs9T9aA6giAt1X7Mg",
-        "description": "The strike came shortly after Saudi air defenses intercepted two Houthi cruise missiles aimed at the Riyadh region, the coalition said.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T23:18:47Z",
-        "sourceCount": "72 sources"
-      },
-      {
         "title": "China secretly tried US seismologist before Trump-Xi talks",
         "url": "https://www.perplexity.ai/page/china-secretly-tried-us-seismo-WRvzVzziSaWRzPISyDL_oA",
         "description": "Youlin Chen faced a closed-door espionage trial Oct. 20 with U.S. diplomats barred, according to U.S. officials and his wife.",
@@ -1427,49 +1841,13 @@
         "sourceCount": "52 sources"
       },
       {
-        "title": "Trump to spend 23 days in Florida, longest of presidency",
-        "url": "https://www.perplexity.ai/page/trump-to-spend-23-days-in-flor-eAMS7N2mR96FI.ABprrvkA",
-        "description": "The Mar-a-Lago stay, starting Saturday, includes hosting the G20 summit at Doral and coincides with a Friday government funding deadline.",
+        "title": "Supreme Court leans toward Trump on third-country removals",
+        "url": "https://www.perplexity.ai/page/supreme-court-leans-toward-tru-AZyjem_YSC.cj2fl1xV8Ww",
+        "description": "Several justices, including Chief Justice John Roberts, still pressed the government over giving migrants only 24 hours' notice to raise fear claims.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-08T19:39:42Z",
-        "sourceCount": "44 sources"
-      },
-      {
-        "title": "Justices appear open to Arizona voter citizenship rule",
-        "url": "https://www.perplexity.ai/page/justices-appear-open-to-arizon-5SwTsZd2RDebzVDLBVYypA",
-        "description": "Arguments Tuesday also showed divisions over Arizona's late voter-roll purges of suspected noncitizens. A ruling is expected by early July.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T19:34:07Z",
-        "sourceCount": "48 sources"
-      },
-      {
-        "title": "DOJ indicts Chinese executive over Megaspeed Nvidia servers",
-        "url": "https://www.perplexity.ai/page/doj-indicts-chinese-executive-guYRocfVSt2ZnlwtO7S8uQ",
-        "description": "Prosecutors allege Shuwei Shao worked with Super Micro co-founder Wally Liaw to ship Nvidia-powered servers to Chinese clients, including a military-linked conglomerate.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T16:59:38Z",
-        "sourceCount": "54 sources"
-      },
-      {
-        "title": "Trump declares 2009 Fort Hood shooting act of terrorism",
-        "url": "https://www.perplexity.ai/page/trump-declares-2009-fort-hood-l1V9ZPhdSoubThvjTYI5wA",
-        "description": "Trump also raised the official death toll to 14 to include Pfc. Francheska Velez's unborn child, days after Nidal Hasan's firing-squad execution.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T21:26:28Z",
-        "sourceCount": "65 sources"
-      },
-      {
-        "title": "House GOP unveils stopgap funding bill through March 19",
-        "url": "https://www.perplexity.ai/page/house-gop-unveils-stopgap-fund-Ksrd1.zUSu.7hWnOiQc_yw",
-        "description": "The narrow bill omits Iran war limits sought by Democrats, setting up a clash with Thune's push for a sweeping year-end package.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T18:38:48Z",
-        "sourceCount": "43 sources"
+        "pubDate": "2026-12-09T17:47:52Z",
+        "sourceCount": "39 sources"
       },
       {
         "title": "Ocasio-Cortez to run for Schumer's Senate seat in 2028",
@@ -1481,15 +1859,6 @@
         "sourceCount": "78 sources"
       },
       {
-        "title": "Nearly 2 million fewer children on SNAP after overhaul",
-        "url": "https://www.perplexity.ai/page/nearly-2-million-fewer-childre-CgpJYK0TQ5ePunREtp59FA",
-        "description": "Children make up roughly a third of the millions who left SNAP since President Trump's 2025 law, as states tighten paperwork rules.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T19:01:40Z",
-        "sourceCount": "32 sources"
-      },
-      {
         "title": "Saxony-Anhalt elects Germany's first far-right state government since World War II",
         "url": "https://www.perplexity.ai/page/saxony-anhalt-elects-afd-s-sie-5qbylGIYS7.o3NnMu.wQNw",
         "description": "Siegmund, 36, won 44 votes in a second-round secret ballot in the Landtag, so at least five rival lawmakers backed him.",
@@ -1499,13 +1868,22 @@
         "sourceCount": "57 sources"
       },
       {
-        "title": "Analysis traces fake Macron-Burnham transcript to Russia",
-        "url": "https://www.perplexity.ai/page/analysis-traces-fake-macron-bu-XOlxFtIySTiNU2T4Dfx1hA",
-        "description": "The Insider found Russian-style errors in the fake call transcript, which U.S. envoys raised in peace talks, the Kyiv Independent reports.",
+        "title": "Trump declares 2009 Fort Hood shooting act of terrorism",
+        "url": "https://www.perplexity.ai/page/trump-declares-2009-fort-hood-l1V9ZPhdSoubThvjTYI5wA",
+        "description": "Trump also raised the official death toll to 14 to include Pfc. Francheska Velez's unborn child, days after Nidal Hasan's firing-squad execution.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-08T03:39:09Z",
-        "sourceCount": "29 sources"
+        "pubDate": "2026-12-08T21:26:28Z",
+        "sourceCount": "65 sources"
+      },
+      {
+        "title": "Justices appear open to Arizona voter citizenship rule",
+        "url": "https://www.perplexity.ai/page/justices-appear-open-to-arizon-5SwTsZd2RDebzVDLBVYypA",
+        "description": "Arguments Tuesday also showed divisions over Arizona's late voter-roll purges of suspected noncitizens. A ruling is expected by early July.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-08T19:34:07Z",
+        "sourceCount": "48 sources"
       },
       {
         "title": "Mamdani seeks $8 billion tax hike beyond Hochul's plan",
@@ -1526,6 +1904,15 @@
         "sourceCount": "71 sources"
       },
       {
+        "title": "Analysis traces fake Macron-Burnham transcript to Russia",
+        "url": "https://www.perplexity.ai/page/analysis-traces-fake-macron-bu-XOlxFtIySTiNU2T4Dfx1hA",
+        "description": "The Insider found Russian-style errors in the fake call transcript, which U.S. envoys raised in peace talks, the Kyiv Independent reports.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-08T03:39:09Z",
+        "sourceCount": "29 sources"
+      },
+      {
         "title": "Zelensky urges US to stop 'balancing' and pressure Putin",
         "url": "https://www.perplexity.ai/page/zelensky-urges-us-to-stop-bala-Nvl8qFLrTUmwjGMAyROk9g",
         "description": "The Ukrainian leader also urged the incoming Democratic-majority Congress not to \"be afraid\" to back Kyiv as U.S.-brokered peace talks stall.",
@@ -1533,6 +1920,15 @@
         "topic": "top",
         "pubDate": "2026-12-08T02:30:01Z",
         "sourceCount": "65 sources"
+      },
+      {
+        "title": "Trump to spend 23 days in Florida, longest of presidency",
+        "url": "https://www.perplexity.ai/page/trump-to-spend-23-days-in-flor-eAMS7N2mR96FI.ABprrvkA",
+        "description": "The Mar-a-Lago stay, starting Saturday, includes hosting the G20 summit at Doral and coincides with a Friday government funding deadline.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-08T19:39:42Z",
+        "sourceCount": "44 sources"
       },
       {
         "title": "Pentagon plans to bar Canada from US-led military exercises",
@@ -1544,15 +1940,6 @@
         "sourceCount": "73 sources"
       },
       {
-        "title": "Trump-allied nonprofit raised $257M from secret donors",
-        "url": "https://www.perplexity.ai/page/trump-allied-nonprofit-raised-oUGkds3sQMm9uLNCA5Dy2w",
-        "description": "A tax filing shows Securing American Greatness roughly doubled the publicly known 2025 fundraising total for Trump's political network.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T01:00:48Z",
-        "sourceCount": "37 sources"
-      },
-      {
         "title": "MPs back Burnham's EU reset bill by 397 votes to 116",
         "url": "https://www.perplexity.ai/page/mps-back-burnham-s-eu-reset-bi-w3LY3D40TZyrFIzLIKeqGw",
         "description": "The European Partnership Bill, which ends most post-Brexit food checks and creates a youth mobility scheme, now moves to committee stage.",
@@ -1562,22 +1949,13 @@
         "sourceCount": "43 sources"
       },
       {
-        "title": "17-year-old indicted for murder in subway killing of chef",
-        "url": "https://www.perplexity.ai/page/17-year-old-indicted-for-murde-GjSnb2LGRlSQa0GY8NVqyQ",
-        "description": "Brooklyn DA Eric Gonzalez said the teen faces up to life in prison. He will be arraigned Dec. 14.",
+        "title": "Nearly 2 million fewer children on SNAP after overhaul",
+        "url": "https://www.perplexity.ai/page/nearly-2-million-fewer-childre-CgpJYK0TQ5ePunREtp59FA",
+        "description": "Children make up roughly a third of the millions who left SNAP since President Trump's 2025 law, as states tighten paperwork rules.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-07T23:21:38Z",
-        "sourceCount": "61 sources"
-      },
-      {
-        "title": "Hegseth drafts order to halt Ukraine aid in shutdown",
-        "url": "https://www.perplexity.ai/page/hegseth-drafts-order-to-halt-u-b56gQC.iRTqEGcDgxl686Q",
-        "description": "The Pentagon memo would also redeploy U.S. troops from NATO countries, as Trump threatens a global pullback before Friday's funding deadline.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T00:32:55Z",
-        "sourceCount": "68 sources"
+        "pubDate": "2026-12-08T19:01:40Z",
+        "sourceCount": "32 sources"
       },
       {
         "title": "Schumer unveils Democratic majority's first 100-day agenda",
@@ -1589,6 +1967,15 @@
         "sourceCount": "34 sources"
       },
       {
+        "title": "17-year-old indicted for murder in subway killing of chef",
+        "url": "https://www.perplexity.ai/page/17-year-old-indicted-for-murde-GjSnb2LGRlSQa0GY8NVqyQ",
+        "description": "Brooklyn DA Eric Gonzalez said the teen faces up to life in prison. He will be arraigned Dec. 14.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-07T23:21:38Z",
+        "sourceCount": "61 sources"
+      },
+      {
         "title": "State Department shuts SHIFTS payment system after hack",
         "url": "https://www.perplexity.ai/page/state-department-shuts-shifts-YBcHzDGeSNm.u5kM4dh2bQ",
         "description": "The tool, used by embassies to pay foreign vendors and process payroll, remained offline Monday as engineers patched vulnerabilities, NBC News reported.",
@@ -1596,6 +1983,15 @@
         "topic": "top",
         "pubDate": "2026-12-07T22:51:19Z",
         "sourceCount": "90 sources"
+      },
+      {
+        "title": "Trump-allied nonprofit raised $257M from secret donors",
+        "url": "https://www.perplexity.ai/page/trump-allied-nonprofit-raised-oUGkds3sQMm9uLNCA5Dy2w",
+        "description": "A tax filing shows Securing American Greatness roughly doubled the publicly known 2025 fundraising total for Trump's political network.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-08T01:00:48Z",
+        "sourceCount": "37 sources"
       },
       {
         "title": "Conservative groups urge CMS to extend Obamacare deadline",
@@ -1607,15 +2003,6 @@
         "sourceCount": "51 sources"
       },
       {
-        "title": "Vance defends using $300M TikTok settlement for Trump arch",
-        "url": "https://www.perplexity.ai/page/vance-defends-using-300m-tikto-ypjLz3QoR0yz2qNn_zcZvQ",
-        "description": "Democrats taking control of Congress in January vowed investigations, calling the transfer to a Park Service account an unlawful bypass of Congress.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-07T23:23:20Z",
-        "sourceCount": "54 sources"
-      },
-      {
         "title": "Supreme Court divided over parents' suit on trans runaways",
         "url": "https://www.perplexity.ai/page/supreme-court-divided-over-par-UlhhNtFnTkS7N7V6CmG1yw",
         "description": "Justices heard arguments Monday on whether parents can challenge a Washington law letting shelters skip parental notice for youth seeking gender-affirming care.",
@@ -1623,6 +2010,15 @@
         "topic": "top",
         "pubDate": "2026-12-07T19:32:34Z",
         "sourceCount": "49 sources"
+      },
+      {
+        "title": "Vance defends using $300M TikTok settlement for Trump arch",
+        "url": "https://www.perplexity.ai/page/vance-defends-using-300m-tikto-ypjLz3QoR0yz2qNn_zcZvQ",
+        "description": "Democrats taking control of Congress in January vowed investigations, calling the transfer to a Park Service account an unlawful bypass of Congress.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-07T23:23:20Z",
+        "sourceCount": "54 sources"
       },
       {
         "title": "California bill would embed state auditors in AI labs",
@@ -1652,15 +2048,6 @@
         "sourceCount": "84 sources"
       },
       {
-        "title": "Congress strikes aviation safety deal after DC midair crash",
-        "url": "https://www.perplexity.ai/page/congress-strikes-aviation-safe-oSN2qRRkSIOVL_751atFLg",
-        "description": "The compromise would require military and civilian aircraft to carry ADS-B In tracking systems by 2031, but still needs congressional approval.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-07T17:30:01Z",
-        "sourceCount": "45 sources"
-      },
-      {
         "title": "Tesla, SpaceX end merger talks after valuation deadlock",
         "url": "https://www.perplexity.ai/page/tesla-spacex-end-merger-talks-Uv29VsEeRXyl4yOZRCL3_w",
         "description": "Tesla said in an SEC filing Monday special committees couldn't agree on terms, scuttling what would have been history's largest corporate merger.",
@@ -1670,15 +2057,6 @@
         "sourceCount": "45 sources"
       },
       {
-        "title": "Prosecutors charge 31 in alleged $730M Obamacare fraud",
-        "url": "https://www.perplexity.ai/page/prosecutors-charge-31-in-alleg-uYbvPqN.Rn6qULVTCx7pGw",
-        "description": "Defendants allegedly enrolled over 536,000 fictitious people, with some men wearing wigs and dresses to take Missouri broker exams, an official says.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-07T17:14:28Z",
-        "sourceCount": "68 sources"
-      },
-      {
         "title": "Hochul pitches $3B in tax hikes for universal child care",
         "url": "https://www.perplexity.ai/page/hochul-pitches-3b-in-tax-hikes-nMW8rGAGRiaF57Ig11wyGg",
         "description": "The governor's op-ed proposes raising the corporate rate on large firms and withholding pass-through taxes for those earning $2 million or more.",
@@ -1686,6 +2064,24 @@
         "topic": "top",
         "pubDate": "2026-12-07T11:09:33Z",
         "sourceCount": "43 sources"
+      },
+      {
+        "title": "Trump threatens troop pullback, Ukraine aid cut in shutdown",
+        "url": "https://www.perplexity.ai/page/trump-threatens-troop-pullback-wVPnVvXcQdiPofOngLbhjQ",
+        "description": "A Pentagon official called the warning \"reality\" as Congress faces a Friday deadline amid a dispute over curbing the Iran war.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-07T20:36:37Z",
+        "sourceCount": "31 sources"
+      },
+      {
+        "title": "Prosecutors charge 31 in alleged $730M Obamacare fraud",
+        "url": "https://www.perplexity.ai/page/prosecutors-charge-31-in-alleg-uYbvPqN.Rn6qULVTCx7pGw",
+        "description": "Defendants allegedly enrolled over 536,000 fictitious people, with some men wearing wigs and dresses to take Missouri broker exams, an official says.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-07T17:14:28Z",
+        "sourceCount": "68 sources"
       },
       {
         "title": "US rebuffs Japan's push to expand Patriot missile output",
@@ -1796,13 +2192,13 @@
         "sourceCount": "65 sources"
       },
       {
-        "title": "Trump names U.N. envoy Waltz White House press secretary",
-        "url": "https://www.perplexity.ai/page/trump-names-u-n-envoy-waltz-wh-TDb0UYj.QtyRKVbjg2iM0A",
-        "description": "Waltz lost his national security adviser job over the Signal chat leak. He now takes over a press office that has struggled to keep a permanent spokesperson.",
+        "title": "Saudi coalition strikes back as Houthis threaten Riyadh",
+        "url": "https://www.perplexity.ai/page/saudi-coalition-strikes-back-a-B5RYe9PfRFOx90UAesAirg",
+        "description": "The coalition told civilians to leave a fuel depot near Sanaa. The Houthis told workers at Aramco's Riyadh headquarters to evacuate.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-05T05:13:06Z",
-        "sourceCount": "65 sources"
+        "pubDate": "2026-12-05T17:04:35Z",
+        "sourceCount": "48 sources"
       },
       {
         "title": "Russia suffers record November losses for minimal gains",
@@ -1814,6 +2210,15 @@
         "sourceCount": "46 sources"
       },
       {
+        "title": "Trump names U.N. envoy Waltz White House press secretary",
+        "url": "https://www.perplexity.ai/page/trump-names-u-n-envoy-waltz-wh-TDb0UYj.QtyRKVbjg2iM0A",
+        "description": "Waltz lost his national security adviser job over the Signal chat leak. He now takes over a press office that has struggled to keep a permanent spokesperson.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-05T05:13:06Z",
+        "sourceCount": "65 sources"
+      },
+      {
         "title": "ICE officer shoots fleeing man in San Antonio, police say",
         "url": "https://www.perplexity.ai/page/ice-officer-shoots-fleeing-man-KpL4ejgfQ6iQmw9BrUD4BQ",
         "description": "Running from immigration agents after an attempted traffic stop, the man was hospitalized in critical condition; San Antonio's mayor demanded answers.",
@@ -1821,15 +2226,6 @@
         "topic": "top",
         "pubDate": "2026-12-04T23:30:10Z",
         "sourceCount": "38 sources"
-      },
-      {
-        "title": "Nvidia delays quarterly filing, flags control weaknesses",
-        "url": "https://www.perplexity.ai/page/nvidia-delays-quarterly-filing-nTKryNgpRtKnV2a0xZMf9A",
-        "description": "The chipmaker tied the material weaknesses to a board probe of CEO Jensen Huang, marking its first missed filing deadline since 2006.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-04T22:15:08Z",
-        "sourceCount": "59 sources"
       },
       {
         "title": "China used AI tool to hack US agencies, officials say",
@@ -1868,13 +2264,13 @@
         "sourceCount": "81 sources"
       },
       {
-        "title": "Supreme Court to weigh third-country deportations Dec. 9",
-        "url": "https://www.perplexity.ai/page/supreme-court-to-weigh-third-c-Nah2wlooSsKUfRGUvXTm0g",
-        "description": "A new tracker counts more than 29,000 third-country removals since January 2025 as Catholic bishops urge justices to reject the policy.",
+        "title": "Nvidia's Huang had nuclear clearance revoked, CNN reports",
+        "url": "https://www.perplexity.ai/page/nvidia-s-huang-had-nuclear-cle-8AeJwFElTKaiQ6MvxXfj9A",
+        "description": "The report came hours after Huang told the Senate Banking Committee he was \"not sure\" whether he still held a clearance.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-04T11:14:18Z",
-        "sourceCount": "74 sources"
+        "pubDate": "2026-12-04T01:03:23Z",
+        "sourceCount": "53 sources"
       },
       {
         "title": "US workers' share of income dips below 50% as profits soar",
@@ -1884,15 +2280,6 @@
         "topic": "top",
         "pubDate": "2026-12-04T02:34:11Z",
         "sourceCount": "27 sources"
-      },
-      {
-        "title": "Nvidia's Huang had nuclear clearance revoked, CNN reports",
-        "url": "https://www.perplexity.ai/page/nvidia-s-huang-had-nuclear-cle-8AeJwFElTKaiQ6MvxXfj9A",
-        "description": "The report came hours after Huang told the Senate Banking Committee he was \"not sure\" whether he still held a clearance.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-04T01:03:23Z",
-        "sourceCount": "53 sources"
       },
       {
         "title": "Judge clears Kennedy Center closure for 2-year renovation",
@@ -1949,13 +2336,13 @@
         "sourceCount": "39 sources"
       },
       {
-        "title": "Trump signs bipartisan energy permitting overhaul into law",
-        "url": "https://www.perplexity.ai/page/trump-signs-bipartisan-energy-PMZ6j8zDSQCXl4WVKrf4Cg",
-        "description": "The law sets two-year targets for environmental reviews, limits lawsuits and requires AI data centers to cover their own power costs.",
+        "title": "Trump denies report he's seeking Hegseth replacement",
+        "url": "https://www.perplexity.ai/page/trump-denies-report-he-s-seeki-m9AUOTVbTDy2O60lsjx8Ig",
+        "description": "Trump called a Washington Post report that he polled allies on Pentagon successors \"false,\" saying he is \"very happy\" with Hegseth's work.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-03T21:11:17Z",
-        "sourceCount": "75 sources"
+        "pubDate": "2026-12-03T14:13:31Z",
+        "sourceCount": "45 sources"
       },
       {
         "title": "Duffy blames L3Harris for ground stop, admits FAA lapses",
@@ -1967,24 +2354,6 @@
         "sourceCount": "57 sources"
       },
       {
-        "title": "Southern California storm floods LA, one presumed dead",
-        "url": "https://www.perplexity.ai/page/southern-california-storm-floo-KKM_sqrJTTOC5tfZJ.8dJQ",
-        "description": "A debris flow struck a Lake Sherwood home in Ventura County, while flash flood warnings covered more than 16 million people.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-02T00:51:32Z",
-        "sourceCount": "78 sources"
-      },
-      {
-        "title": "Trump denies report he's seeking Hegseth replacement",
-        "url": "https://www.perplexity.ai/page/trump-denies-report-he-s-seeki-m9AUOTVbTDy2O60lsjx8Ig",
-        "description": "Trump called a Washington Post report that he polled allies on Pentagon successors \"false,\" saying he is \"very happy\" with Hegseth's work.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-03T14:13:31Z",
-        "sourceCount": "45 sources"
-      },
-      {
         "title": "Rep. Pressley hospitalized after 'debilitating head pain'",
         "url": "https://www.perplexity.ai/page/rep-pressley-hospitalized-afte-S9nEAw4QRG2sZs6f1RpIRw",
         "description": "Her office said she found the Capitol's attending physician office unexpectedly closed before EMTs took her to a hospital.",
@@ -1992,6 +2361,24 @@
         "topic": "top",
         "pubDate": "2026-12-02T03:05:24Z",
         "sourceCount": "31 sources"
+      },
+      {
+        "title": "Trump's Russian diesel deal falters as last tanker leaves",
+        "url": "https://www.perplexity.ai/page/trump-s-russian-diesel-deal-fa-zJYpinnETiam9t_cuxlg2g",
+        "description": "The Agioi Fanendes left waters off New York for a non-US destination, meaning no fuel from the October pact reached American shores.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-02T18:08:26Z",
+        "sourceCount": "63 sources"
+      },
+      {
+        "title": "Southern California storm floods LA, one presumed dead",
+        "url": "https://www.perplexity.ai/page/southern-california-storm-floo-KKM_sqrJTTOC5tfZJ.8dJQ",
+        "description": "A debris flow struck a Lake Sherwood home in Ventura County, while flash flood warnings covered more than 16 million people.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-02T00:51:32Z",
+        "sourceCount": "78 sources"
       },
       {
         "title": "Pentagon confirms China tested space weapon in orbit",
@@ -2003,13 +2390,13 @@
         "sourceCount": "58 sources"
       },
       {
-        "title": "Trump's Russian diesel deal falters as last tanker leaves",
-        "url": "https://www.perplexity.ai/page/trump-s-russian-diesel-deal-fa-zJYpinnETiam9t_cuxlg2g",
-        "description": "The Agioi Fanendes left waters off New York for a non-US destination, meaning no fuel from the October pact reached American shores.",
+        "title": "Senate passes new Epstein files bill, sending it to Trump",
+        "url": "https://www.perplexity.ai/page/senate-passes-new-epstein-file-6uIhgxJ5R2i1jwAk9e44TA",
+        "description": "Approved unanimously after a 419-4 House vote, the bill would let survivors and state prosecutors sue the Justice Department over withheld files.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-02T18:08:26Z",
-        "sourceCount": "63 sources"
+        "pubDate": "2026-12-02T17:10:05Z",
+        "sourceCount": "73 sources"
       },
       {
         "title": "Warren Buffett, the 'Oracle of Omaha,' dies at 96",
@@ -2030,40 +2417,13 @@
         "sourceCount": "43 sources"
       },
       {
-        "title": "Senate passes new Epstein files bill, sending it to Trump",
-        "url": "https://www.perplexity.ai/page/senate-passes-new-epstein-file-6uIhgxJ5R2i1jwAk9e44TA",
-        "description": "Approved unanimously after a 419-4 House vote, the bill would let survivors and state prosecutors sue the Justice Department over withheld files.",
+        "title": "Iran threatens Gulf oil exports as Trump rejects deal",
+        "url": "https://www.perplexity.ai/page/iran-threatens-gulf-oil-export-5XigdnCsRnStJaN_xAzNnA",
+        "description": "Iranian Parliament Speaker Ghalibaf warned no one could export Gulf oil if the U.S. naval blockade continues in the nine-month war.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-02T17:10:05Z",
-        "sourceCount": "73 sources"
-      },
-      {
-        "title": "Study projects first US population decline amid immigration crackdown",
-        "url": "https://www.perplexity.ai/page/brookings-aei-study-projects-f-O01iqae5RYWRI_jU484YDA",
-        "description": "Net outflows of up to 890,000 immigrants would outweigh roughly 500,000 more births than deaths, decades ahead of CBO projections.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-01T14:20:14Z",
-        "sourceCount": "34 sources"
-      },
-      {
-        "title": "Iran's Guards vow to soon counter US naval blockade",
-        "url": "https://www.perplexity.ai/page/iran-s-guards-vow-to-soon-coun-fDKe_F2GQp.oxkyU.V_8Gg",
-        "description": "A Guards navy official said Tehran could target U.S. interests across the region, as Iran claimed three tankers hit mines near Hormuz.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-01T17:15:08Z",
-        "sourceCount": "43 sources"
-      },
-      {
-        "title": "Trump says US no longer seeking agreement with Iran",
-        "url": "https://www.perplexity.ai/page/trump-says-us-no-longer-seekin-gC0DQv05SXWeYhzJuzjaiQ",
-        "description": "Trump says Washington wants a lasting end to the war, not a short-term fix. He spoke hours after Qatar said it was working to restart talks.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-01T18:38:27Z",
-        "sourceCount": "41 sources"
+        "pubDate": "2026-12-02T11:30:39Z",
+        "sourceCount": "55 sources"
       },
       {
         "title": "Schumer beats Van Hollen to stay Senate Democratic leader",
@@ -2075,6 +2435,33 @@
         "sourceCount": "59 sources"
       },
       {
+        "title": "Study projects first US population decline amid immigration crackdown",
+        "url": "https://www.perplexity.ai/page/brookings-aei-study-projects-f-O01iqae5RYWRI_jU484YDA",
+        "description": "Net outflows of up to 890,000 immigrants would outweigh roughly 500,000 more births than deaths, decades ahead of CBO projections.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-01T14:20:14Z",
+        "sourceCount": "34 sources"
+      },
+      {
+        "title": "Trump says US no longer seeking agreement with Iran",
+        "url": "https://www.perplexity.ai/page/trump-says-us-no-longer-seekin-gC0DQv05SXWeYhzJuzjaiQ",
+        "description": "Trump says Washington wants a lasting end to the war, not a short-term fix. He spoke hours after Qatar said it was working to restart talks.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-01T18:38:27Z",
+        "sourceCount": "41 sources"
+      },
+      {
+        "title": "Iran's Guards vow to soon counter US naval blockade",
+        "url": "https://www.perplexity.ai/page/iran-s-guards-vow-to-soon-coun-fDKe_F2GQp.oxkyU.V_8Gg",
+        "description": "A Guards navy official said Tehran could target U.S. interests across the region, as Iran claimed three tankers hit mines near Hormuz.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-01T17:15:08Z",
+        "sourceCount": "43 sources"
+      },
+      {
         "title": "Xi hosts Kim on first state visit, pledges closer ties",
         "url": "https://www.perplexity.ai/page/xi-hosts-kim-on-first-state-vi-q3.urhq5TP60D.ZgJysM4A",
         "description": "The first state visit by a North Korean leader since 1982 comes ahead of Xi's planned meeting with Trump in Miami.",
@@ -2084,13 +2471,13 @@
         "sourceCount": "55 sources"
       },
       {
-        "title": "Iran threatens Gulf oil exports as Trump rejects deal",
-        "url": "https://www.perplexity.ai/page/iran-threatens-gulf-oil-export-5XigdnCsRnStJaN_xAzNnA",
-        "description": "Iranian Parliament Speaker Ghalibaf warned no one could export Gulf oil if the U.S. naval blockade continues in the nine-month war.",
+        "title": "UN report accuses Israel of war crimes in Lebanon",
+        "url": "https://www.perplexity.ai/page/un-report-accuses-israel-of-wa-nojmqsNOQy6F6uY3FQU7Ww",
+        "description": "The UN human rights office cited possible crimes against humanity and accused Hezbollah of war crimes; Israel dismissed the findings as biased.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-02T11:30:39Z",
-        "sourceCount": "55 sources"
+        "pubDate": "2026-12-01T11:11:38Z",
+        "sourceCount": "47 sources"
       },
       {
         "title": "Turkey says it's ready to give up S-400s for F-35 jets",
@@ -2099,15 +2486,6 @@
         "source": "Perplexity",
         "topic": "top",
         "pubDate": "2026-12-01T11:26:19Z",
-        "sourceCount": "47 sources"
-      },
-      {
-        "title": "UN report accuses Israel of war crimes in Lebanon",
-        "url": "https://www.perplexity.ai/page/un-report-accuses-israel-of-wa-nojmqsNOQy6F6uY3FQU7Ww",
-        "description": "The UN human rights office cited possible crimes against humanity and accused Hezbollah of war crimes; Israel dismissed the findings as biased.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-01T11:11:38Z",
         "sourceCount": "47 sources"
       },
       {
@@ -2307,402 +2685,6 @@
         "topic": "top",
         "pubDate": "2026-11-28T20:34:41Z",
         "sourceCount": "55 sources"
-      },
-      {
-        "title": "Magnitude 5.0 quake off Manhattan Beach jolts LA area",
-        "url": "https://www.perplexity.ai/page/magnitude-5-0-quake-off-manhat-Qal3HMnOSOuE6nJOGkS8iw",
-        "description": "The USGS revised the offshore temblor's magnitude twice before settling on 5.0, with no initial reports of injuries or tsunami danger.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T18:48:43Z",
-        "sourceCount": "51 sources"
-      },
-      {
-        "title": "Forecasters say super El Niño to flip to La Niña in 2027",
-        "url": "https://www.perplexity.ai/page/forecasters-say-super-el-nino-xVSLe04aQKuUwsUxjzkhPQ",
-        "description": "Models show the record-strength warming peaking around December, then collapsing through spring, as FAO and WFP flag new El Niño hunger hotspots.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T17:19:04Z",
-        "sourceCount": "48 sources"
-      },
-      {
-        "title": "Macy's 100th parade steps off after first storm delay",
-        "url": "https://www.perplexity.ai/page/macy-s-100th-parade-steps-off-6nQtXREgTteZfDx2jNaMHg",
-        "description": "A record 100 balloons and 1,000 clowns marched through Manhattan two days after a coastal storm forced the event's first weather postponement.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T16:19:13Z",
-        "sourceCount": "59 sources"
-      },
-      {
-        "title": "DOJ taps Blanche aides for high-profile cases, Post finds",
-        "url": "https://www.perplexity.ai/page/doj-taps-blanche-aides-for-hig-6ES93wBKTZih4PhPzmMu9A",
-        "description": "Political appointees are stepping into cases involving Trump's foes as staff departures mount, though the department denies leaning heavily on them.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T14:06:59Z",
-        "sourceCount": "55 sources"
-      },
-      {
-        "title": "Zelenskyy orders full destruction of Crimean Bridge",
-        "url": "https://www.perplexity.ai/page/zelenskyy-orders-full-destruct-vPnr4YNRSMGwTQ6TVuz4nQ",
-        "description": "Ukrainian forces are preparing new strikes after mid-November attacks collapsed a road span of Russia's only link to occupied Crimea, sources say.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T11:18:37Z",
-        "sourceCount": "37 sources"
-      },
-      {
-        "title": "US forces repelled drone swarm at RAF Lakenheath",
-        "url": "https://www.perplexity.ai/page/us-forces-repelled-drone-swarm-PipRgpDwSBOFjPqn_H9CzQ",
-        "description": "About six drones swarmed the Suffolk base on Nov. 13. Sources suspect links to Iran, and none of the drones were recovered.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T11:09:03Z",
-        "sourceCount": "59 sources"
-      },
-      {
-        "title": "Iran warns Iraq after Trump backs PM's smuggling crackdown",
-        "url": "https://www.perplexity.ai/page/iran-warns-iraq-after-trump-ba-8SaSTQrUS8i6QWAJ3q5Xgg",
-        "description": "Trump endorsed Prime Minister Ali al-Zaidi's drive to curb oil smuggling and disarm militias as Baghdad moves to seize Kurdish-run border crossings.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T14:05:09Z",
-        "sourceCount": "72 sources"
-      },
-      {
-        "title": "Putin pushes AI expansion as sanctions squeeze chip access",
-        "url": "https://www.perplexity.ai/page/putin-pushes-ai-expansion-as-s-SUMhvToSQaCuNxgC4PR2Ow",
-        "description": "At Moscow's AI Journey conference Nov. 26, Putin called for updating the national AI strategy through 2036 and backing sovereign models.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T00:58:28Z",
-        "sourceCount": "66 sources"
-      },
-      {
-        "title": "US military says it disabled ship running Iran blockade",
-        "url": "https://www.perplexity.ai/page/us-military-says-it-disabled-s-1T29t5r7T8iEma57syUUXw",
-        "description": "A U.S. aircraft struck the Palau-flagged Pacific Archer after it left Bandar Abbas, while an Iranian adviser vowed to break the embargo.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T19:49:29Z",
-        "sourceCount": "40 sources"
-      },
-      {
-        "title": "Half a dozen Trump officials now live on military bases",
-        "url": "https://www.perplexity.ai/page/half-a-dozen-trump-officials-n-d5MNa8BNTkSmf4p8jgcDmQ",
-        "description": "Treasury Secretary Scott Bessent is the latest to move after threats, and the Pentagon must now report to Congress on their housing costs.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-28T02:24:30Z",
-        "sourceCount": "88 sources"
-      },
-      {
-        "title": "Russian convoys bound for Libya turn back after sinking",
-        "url": "https://www.perplexity.ai/page/russian-convoys-bound-for-liby-Cmt08NlrQruVI.2a3LTFqg",
-        "description": "Officials told Reuters a frigate-escorted convoy reversed course after Ukrainian sea drones sank the corvette Merkury in Benghazi.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T18:17:49Z",
-        "sourceCount": "34 sources"
-      },
-      {
-        "title": "Dow notches best week since 2022 as AI stocks rebound",
-        "url": "https://www.perplexity.ai/page/dow-notches-best-week-since-20-tiSniYTbTl.3nyvGYkvSFQ",
-        "description": "Stocks closed higher in a shortened post-Thanksgiving session, with the Dow and S&P 500 posting big weekly gains after a turbulent stretch.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T18:15:52Z",
-        "sourceCount": "47 sources"
-      },
-      {
-        "title": "Trump says NATO allies now assisting US war on Iran",
-        "url": "https://www.perplexity.ai/page/trump-says-nato-allies-now-ass-_riwXBy2RIigA9.zo7IiCQ",
-        "description": "Trump offered no details on allied involvement, speaking a day after meeting NATO chief Mark Rutte at Mar-a-Lago in Florida.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T23:44:48Z",
-        "sourceCount": "93 sources"
-      },
-      {
-        "title": "Hackers breach US Air Force Cloud One platform",
-        "url": "https://www.perplexity.ai/page/hackers-breach-us-air-force-cl-WdWzIXwKSvGzQzVMKxKQBQ",
-        "description": "Intruders reached the multi-cloud hub's control plane, Reuters reports. US Cyber Command has been called in, and the Air Force has paused migrations and software updates.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T11:16:17Z",
-        "sourceCount": "55 sources"
-      },
-      {
-        "title": "US pressed Venezuela, Iraq to weigh OPEC exit, sources say",
-        "url": "https://www.perplexity.ai/page/us-pressed-venezuela-iraq-to-w-1wUQayRwQdG99Z3RB5QD9Q",
-        "description": "Washington also blocked Venezuela's annual OPEC dues payment, according to Reuters, as OPEC+ ministers prepare to meet Sunday on output policy.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T11:14:44Z",
-        "sourceCount": "45 sources"
-      },
-      {
-        "title": "Russian envoy says nuclear war with NATO inching closer",
-        "url": "https://www.perplexity.ai/page/russian-envoy-says-nuclear-war-K1lZFCcrSO6bbsRUmCBN9g",
-        "description": "Russia's OSCE envoy Dmitry Polyansky accused NATO members of joining drone attacks on Russian ships in the Baltic Sea.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T02:43:50Z",
-        "sourceCount": "43 sources"
-      },
-      {
-        "title": "Iranian figures blame Ukraine for deadly Kuwait strike",
-        "url": "https://www.perplexity.ai/page/iranian-figures-blame-ukraine-TWotX4rrRoGSOO7_npNcuQ",
-        "description": "Kuwait and Italy blame Tehran for the attack that killed two Italian technicians. The Iranian figures offered no evidence implicating Kyiv.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-27T02:19:34Z",
-        "sourceCount": "50 sources"
-      },
-      {
-        "title": "Trump says he urged Putin to halt aggression in Europe",
-        "url": "https://www.perplexity.ai/page/trump-says-he-urged-putin-to-h-XaQGoP_FQXiNmXcAFaO5kQ",
-        "description": "Trump's post followed a joint statement with NATO chief Mark Rutte urging Russia to avoid actions that widen the Ukraine war.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-26T17:12:19Z",
-        "sourceCount": "35 sources"
-      },
-      {
-        "title": "IISS warns Russian sabotage in Europe risks mass casualties",
-        "url": "https://www.perplexity.ai/page/iiss-warns-russian-sabotage-in-DUbu2RdpSIaw4bHrVZOdRA",
-        "description": "A London think tank says incidents involving explosives and arson roughly doubled over the past year, with Germany and Poland hit hardest.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-26T17:15:33Z",
-        "sourceCount": "64 sources"
-      },
-      {
-        "title": "Iran rations power, cuts bread subsidies under US blockade",
-        "url": "https://www.perplexity.ai/page/iran-rations-power-cuts-bread-eEj7OAaWQUKfoJYEiDWb7w",
-        "description": "President Masoud Pezeshkian told state television \"we have no money\" as a U.S. naval blockade and months of war drain Iran's finances.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-26T11:05:10Z",
-        "sourceCount": "31 sources"
-      },
-      {
-        "title": "Trump calls pre-election GDP data fake, demands investigation",
-        "url": "https://www.perplexity.ai/page/trump-calls-pre-election-gdp-d-t6UboxFpQMKWdjboXwsZ.w",
-        "description": "Trump alleged without evidence that a routine revision lifting third-quarter growth to 4.3% from 3.4% exposed a deliberate pre-election undercount.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-26T15:23:55Z",
-        "sourceCount": "72 sources"
-      },
-      {
-        "title": "UK net migration falls to 77,000, lowest since 1997",
-        "url": "https://www.perplexity.ai/page/uk-net-migration-falls-to-7700-S9nRohjrT1aOqNLCoZk7kA",
-        "description": "ONS provisional figures show net migration more than halved in a year, driven by fewer non-EU arrivals for work and study.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-26T10:24:38Z",
-        "sourceCount": "28 sources"
-      },
-      {
-        "title": "France defends Ukraine's Libya strikes as Italy objects",
-        "url": "https://www.perplexity.ai/page/france-defends-ukraine-s-libya-pXXj1aU.S2mBxbz2kkxWMg",
-        "description": "Foreign Minister Jean-Noel Barrot cited Kyiv's right to self-defense, while Italy's Antonio Tajani said the strikes near Benghazi violated Libya's sovereignty.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-26T07:31:09Z",
-        "sourceCount": "69 sources"
-      },
-      {
-        "title": "NATO allies expect US to delay Europe troop cut decision",
-        "url": "https://www.perplexity.ai/page/nato-allies-expect-us-to-delay-0dItX8i9SLm5RiDaiWg_nQ",
-        "description": "Allies now expect cuts of about 5,000 troops, mostly in Germany, as the Trump administration focuses on Ukraine peace talks, Bloomberg reports.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-26T07:23:42Z",
-        "sourceCount": "49 sources"
-      },
-      {
-        "title": "Kim urges wider tactical nuclear deployment on site tour",
-        "url": "https://www.perplexity.ai/page/kim-urges-wider-tactical-nucle-nqlG8Pt3TY2RzVy71uMrQw",
-        "description": "Touring nuclear material factories and a weapons institute, Kim called North Korea's nuclear status \"absolutely inviolable,\" according to state media KCNA.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-26T01:41:51Z",
-        "sourceCount": "54 sources"
-      },
-      {
-        "title": "Kushner says Putin showed restraint, vowed not to use nuclear weapons",
-        "url": "https://www.perplexity.ai/page/kushner-says-putin-vowed-not-t-WeDU3EKnRNqoMd1c94fADw",
-        "description": "In a podcast interview, the White House envoy called Putin a \"grandmaster of politics\" and said territorial talks on Ukraine are deadlocked.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T23:19:24Z",
-        "sourceCount": "23 sources"
-      },
-      {
-        "title": "Judge upholds Mamdani's rent freeze, tosses landlord suit",
-        "url": "https://www.perplexity.ai/page/judge-upholds-mamdani-s-rent-f-QJ2e_ijrSsK4L2MvoXn2tA",
-        "description": "Justice Brendan Lantry found the Rent Guidelines Board acted rationally, though he called Mamdani's campaign freeze pledge \"reckless and irresponsible.\"",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T21:38:41Z",
-        "sourceCount": "27 sources"
-      },
-      {
-        "title": "Democrats demand AI curbs over unreleased model fears",
-        "url": "https://www.perplexity.ai/page/democrats-demand-ai-curbs-over-4MW4Du6DTHeECzbdoX9z5w",
-        "description": "Sens. Kelly, Schatz and Van Hollen, joined by Sanders, urged swift guardrails after insiders doubted labs can safely control unreleased systems.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T21:33:51Z",
-        "sourceCount": "51 sources"
-      },
-      {
-        "title": "Finland, Norway used oligarch to reach Putin, WSJ says",
-        "url": "https://www.perplexity.ai/page/finland-norway-used-oligarch-t-0ePRu23GREK5IUMQTSSNfw",
-        "description": "Stubb and Støre sought to ease Kremlin fears of a NATO blockade in the Baltic Sea before their Oct. 27 call with Putin.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T19:50:26Z",
-        "sourceCount": "36 sources"
-      },
-      {
-        "title": "EU, China reject US overcapacity claims behind new tariffs",
-        "url": "https://www.perplexity.ai/page/eu-china-reject-us-overcapacit-4atSv8HKSvq0OPdi.TYSOw",
-        "description": "Trade Representative Greer proposed Section 301 duties on 14 economies, including 15% on EU goods and up to 20% on Chinese imports.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T18:13:52Z",
-        "sourceCount": "55 sources"
-      },
-      {
-        "title": "FCC clears SpaceX for 1 million orbital data centers",
-        "url": "https://www.perplexity.ai/page/fcc-clears-spacex-for-1-millio-N2HQD7wWSaGYsq88LaAJoA",
-        "description": "The FCC approved SpaceX's Starmind constellation, which the agency says will help meet fast-growing demand for AI computing power.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T17:14:29Z",
-        "sourceCount": "103 sources"
-      },
-      {
-        "title": "Poland to create no-fly zone along Ukraine border",
-        "url": "https://www.perplexity.ai/page/poland-to-create-no-fly-zone-a-wfEYgkYNTDGk2MV0dZUFzA",
-        "description": "Deputy Defense Minister Cezary Tomczyk said the ordinance should take effect around year's end, after Russian missile and drone incursions.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T16:19:47Z",
-        "sourceCount": "46 sources"
-      },
-      {
-        "title": "Army detonates lead azide stockpile in Iowa despite outcry",
-        "url": "https://www.perplexity.ai/page/army-detonates-lead-azide-stoc-HqfIXUzrQFWw9wRl3_SKCg",
-        "description": "The controlled blast near Middletown destroyed the nation's entire stock of the degraded explosive after a court cleared the EPA's emergency permit.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T15:20:39Z",
-        "sourceCount": "47 sources"
-      },
-      {
-        "title": "Macron vows to halt EU budget talks without December deal",
-        "url": "https://www.perplexity.ai/page/macron-vows-to-halt-eu-budget-.X.w1XcFSjiZjN1NYVWdYw",
-        "description": "The warning came a day before a Brussels summit, as France rejects proposed cuts to farm aid in the EU's 2028–2034 budget.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T14:34:26Z",
-        "sourceCount": "43 sources"
-      },
-      {
-        "title": "Alice Huang-linked firms used $270M AI servers for loans",
-        "url": "https://www.perplexity.ai/page/alice-huang-linked-firms-used-0FlH_s6PQsyNtlwZ8H37kA",
-        "description": "Chinese central-bank filings reviewed by Reuters show firms tied to her family leased or pledged the hardware, days after Washington blacklisted Megaspeed.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T14:14:51Z",
-        "sourceCount": "49 sources"
-      },
-      {
-        "title": "Fed's preferred inflation gauge climbs to 3.8% in October",
-        "url": "https://www.perplexity.ai/page/fed-s-preferred-inflation-gaug-Raz2L1FhTlOHoLFC5cE8mQ",
-        "description": "Core PCE rose to 3.3%, above forecasts, strengthening expectations of a rate hike at the Federal Reserve's Dec. 8–9 meeting.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T14:06:25Z",
-        "sourceCount": "48 sources"
-      },
-      {
-        "title": "US shelves Russia business lure in Ukraine talks, FT says",
-        "url": "https://www.perplexity.ai/page/us-shelves-russia-business-lur-R2pUqMFwT1iW4IL7.T276A",
-        "description": "Envoys Kushner and Witkoff told Europeans corporate partnerships are no longer central after Moscow showed little interest; a US official disputed it.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T11:15:58Z",
-        "sourceCount": "33 sources"
-      },
-      {
-        "title": "Trump approves disaster declaration for Florida flooding",
-        "url": "https://www.perplexity.ai/page/trump-approves-disaster-declar-W9a9sRxkSvyuSswHOdyLdg",
-        "description": "Federal aid will help residents in six counties as National Guard troops clear flooded Hollywood homes and Lake Monroe nears its crest.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T11:04:34Z",
-        "sourceCount": "31 sources"
-      },
-      {
-        "title": "US proposes tariffs up to 20% on China, EU, 12 others",
-        "url": "https://www.perplexity.ai/page/us-proposes-tariffs-up-to-20-o-zyRgy3CjS6an1wMNqQKtmQ",
-        "description": "The USTR wrapped up its excess-capacity probe for 14 economies. The duties could take effect as early as January, after public hearings.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-25T11:04:15Z",
-        "sourceCount": "83 sources"
-      },
-      {
-        "title": "US jury convicts Huawei of bank fraud, trade secret theft",
-        "url": "https://www.perplexity.ai/page/us-jury-convicts-huawei-of-ban-maswf269RlCvvfhtb.rUXQ",
-        "description": "A Brooklyn federal jury found the Chinese tech giant guilty on 10 of 12 counts but acquitted it of racketeering conspiracy.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-24T20:44:53Z",
-        "sourceCount": "16 sources"
-      },
-      {
-        "title": "CIA, ODNI hit by breach of open-source intel network",
-        "url": "https://www.perplexity.ai/page/cia-odni-hit-by-breach-of-open-Btg72NCdRtmaYnCOXgIhZQ",
-        "description": "The intrusion exposed some unclassified information on an open-source analysis platform. Officials say classified systems were not affected, and the attacker remains unknown.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-24T20:12:29Z",
-        "sourceCount": "10 sources"
-      },
-      {
-        "title": "Trump aides debate targeting Iran's leaders, NBC reports",
-        "url": "https://www.perplexity.ai/page/trump-aides-debate-targeting-i-xrBV53JeQ9Ks51vi3D.Nqw",
-        "description": "Supporters say striking Iran's leadership could end the nearly nine-month war. Critics warn it could embolden remaining hardliners and endanger U.S. officials.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-24T17:16:04Z",
-        "sourceCount": "11 sources"
-      },
-      {
-        "title": "US consumer confidence jumps to 103.3 after midterms",
-        "url": "https://www.perplexity.ai/page/us-consumer-confidence-jumps-t-vYdMcrtRQ8eAj8L92ot5fg",
-        "description": "The Conference Board's index beat forecasts and returned to levels last seen in January 2025 as job optimism grew and gas prices fell.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-24T15:25:08Z",
-        "sourceCount": "21 sources"
-      },
-      {
-        "title": "Zelenskyy confirms drone strike on Russian ship in Gulf of Finland",
-        "url": "https://www.perplexity.ai/page/zelenskyy-confirms-ukraine-dro-cvq6qAsqSDOU_dGe4UHVuA",
-        "description": "He called cargo vessel Sparta II a legitimate target, claiming it carried weapons, ending Kyiv's silence on the Gulf of Finland attack.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-11-24T14:23:15Z",
-        "sourceCount": "13 sources"
       }
     ],
     "tech": [],
