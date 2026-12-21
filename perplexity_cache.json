@@ -1,6 +1,51 @@
 {
   "stories": [
     {
+      "title": "Trump says election fraud report filed, kept classified",
+      "url": "https://www.perplexity.ai/page/trump-says-election-fraud-repo-t3iI_cfFROaUbSczzbfyqQ",
+      "description": "Trump called the report comprehensive and accurate but disclosed no findings, saying it will be declassified \"at the appropriate time.\"",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-20T20:07:30Z",
+      "sourceCount": "62 sources"
+    },
+    {
+      "title": "WSJ: Open-source AI tool Artex fuels hacks on banks",
+      "url": "https://www.perplexity.ai/page/wsj-open-source-ai-tool-artex-z0395TTxSKWtJ3AA2IXWwA",
+      "description": "A ThreatBook researcher built Artex to find network flaws, and it is now tied to hundreds of intrusions, The Wall Street Journal reports.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-20T18:02:33Z",
+      "sourceCount": "58 sources"
+    },
+    {
+      "title": "RFK Jr.'s health overhaul gains steam despite legal walls",
+      "url": "https://www.perplexity.ai/page/rfk-jr-s-health-overhaul-gains-.EwDRnTcTLaLTrjLL64yBg",
+      "description": "A Wall Street Journal analysis finds Kennedy's changes face court blocks and industry pushback, though officials say Stephen Miller is reviving momentum.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-20T18:02:13Z",
+      "sourceCount": "67 sources"
+    },
+    {
+      "title": "Senate sinks defense bill, ending 65-year NDAA streak",
+      "url": "https://www.perplexity.ai/page/senate-sinks-defense-bill-endi-9OUVwLbOTlOMwyUGk18b2w",
+      "description": "The 56-42 vote fell short of the 60 votes needed after Democrats pushed for limits on President Trump's military operations against Iran.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-20T18:01:46Z",
+      "sourceCount": "54 sources"
+    },
+    {
+      "title": "US intelligence blames Russia for Serbia factory blasts",
+      "url": "https://www.perplexity.ai/page/us-intelligence-blames-russia-y8Z9DvmMRP6g87KlITu7aQ",
+      "description": "The assessment ties Russia's military spy service to explosions that killed 16 people; Moscow denies involvement as Serbia seeks international investigators.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-20T11:28:44Z",
+      "sourceCount": "89 sources"
+    },
+    {
       "title": "ICE readies arrests of Somali refugees after Rubio order",
       "url": "https://www.perplexity.ai/page/ice-readies-arrests-of-somali-wHVDHw4uQWWnULyZ4q8dyQ",
       "description": "Secretary of State Marco Rubio's Friday determination lets DHS seek removal of more than 4,400 Somali refugees who lack green cards.",
@@ -289,42 +334,6 @@
       "sourceCount": "53 sources"
     },
     {
-      "title": "US banks tie AI-fueled cyberattacks to China, WSJ reports",
-      "url": "https://www.perplexity.ai/page/us-banks-tie-ai-fueled-cyberat-7alG4Cy4QHS9wqXEYcyqtw",
-      "description": "Major lenders believe there is a high probability that China and other state actors are behind many attacks, some using the automated hacking tool Artex.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-18T00:43:39Z",
-      "sourceCount": "65 sources"
-    },
-    {
-      "title": "Arkansas Supreme Court suspends Chief Justice Karen Baker",
-      "url": "https://www.perplexity.ai/page/arkansas-supreme-court-suspend-9xP9uDBuT7O0BE4V_VNgzQ",
-      "description": "The 4-1 order cites her conduct around bar exam tampering probe; her son was among 82 attorneys whose scores were allegedly altered.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-18T00:24:22Z",
-      "sourceCount": "40 sources"
-    },
-    {
-      "title": "Araghchi says no serious talks underway with US",
-      "url": "https://www.perplexity.ai/page/araghchi-says-no-serious-talks-PVGnuE6NTX.U6DazNx6WeA",
-      "description": "Araghchi said messages are being exchanged, as maritime sources reported Iranian strikes on at least eight oil tankers in one day.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-17T20:22:57Z",
-      "sourceCount": "71 sources"
-    },
-    {
-      "title": "Romania foils Russian sabotage plots targeting air base",
-      "url": "https://www.perplexity.ai/page/romania-foils-russian-sabotage-oRflOHjiRt.sVCkMzkgnVg",
-      "description": "SRI and MApN say the plots also targeted explosives and drone makers and energy sites, using foreigners recruited on Telegram and paid in crypto.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-17T18:54:12Z",
-      "sourceCount": "59 sources"
-    },
-    {
       "title": "NYC Council passes first-in-nation Amazon delivery law",
       "url": "https://www.perplexity.ai/page/nyc-council-passes-first-in-na-9ec0qaJ9S4ScKm2Zxfj0Bg",
       "description": "The 41-8 vote restricts how Amazon uses third-party subcontractors, despite the company's warnings of up to $5 delivery surcharges and lawsuits.",
@@ -350,6 +359,33 @@
       "topic": "top",
       "pubDate": "2026-12-17T21:27:21Z",
       "sourceCount": "115 sources"
+    },
+    {
+      "title": "Araghchi says no serious talks underway with US",
+      "url": "https://www.perplexity.ai/page/araghchi-says-no-serious-talks-PVGnuE6NTX.U6DazNx6WeA",
+      "description": "Araghchi said messages are being exchanged, as maritime sources reported Iranian strikes on at least eight oil tankers in one day.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-17T20:22:57Z",
+      "sourceCount": "71 sources"
+    },
+    {
+      "title": "Romania foils Russian sabotage plots targeting air base",
+      "url": "https://www.perplexity.ai/page/romania-foils-russian-sabotage-oRflOHjiRt.sVCkMzkgnVg",
+      "description": "SRI and MApN say the plots also targeted explosives and drone makers and energy sites, using foreigners recruited on Telegram and paid in crypto.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-17T18:54:12Z",
+      "sourceCount": "59 sources"
+    },
+    {
+      "title": "Arkansas Supreme Court suspends Chief Justice Karen Baker",
+      "url": "https://www.perplexity.ai/page/arkansas-supreme-court-suspend-9xP9uDBuT7O0BE4V_VNgzQ",
+      "description": "The 4-1 order cites her conduct around bar exam tampering probe; her son was among 82 attorneys whose scores were allegedly altered.",
+      "source": "Perplexity",
+      "topic": "top",
+      "pubDate": "2026-12-18T00:24:22Z",
+      "sourceCount": "40 sources"
     },
     {
       "title": "France's parliament scraps 'conjugal duty' in marriage",
@@ -406,13 +442,13 @@
       "sourceCount": "45 sources"
     },
     {
-      "title": "House rejects defense bill a third time over Iran war",
-      "url": "https://www.perplexity.ai/page/house-rejects-defense-bill-a-t-ZJoMLcCNRtup9NoL3Z8jJA",
-      "description": "The 205-216 vote leaves Congress at risk of failing to pass the annual military policy bill for the first time since 1961.",
+      "title": "House passes six-month extension of US surveillance law",
+      "url": "https://www.perplexity.ai/page/house-passes-six-month-extensi-AOoFEZygS.WVVX8yCd_4gQ",
+      "description": "The 333-88 vote renews Section 702 through June 17, 2027, under a Johnson-Democrat deal; Sen. Mike Lee vows to block it.",
       "source": "Perplexity",
       "topic": "top",
-      "pubDate": "2026-12-17T11:07:07Z",
-      "sourceCount": "42 sources"
+      "pubDate": "2026-12-17T05:25:08Z",
+      "sourceCount": "31 sources"
     },
     {
       "title": "US says chip, Taiwan policy unchanged after Trump-Xi dinner",
@@ -431,15 +467,6 @@
       "topic": "top",
       "pubDate": "2026-12-17T01:06:55Z",
       "sourceCount": "39 sources"
-    },
-    {
-      "title": "House passes six-month extension of US surveillance law",
-      "url": "https://www.perplexity.ai/page/house-passes-six-month-extensi-AOoFEZygS.WVVX8yCd_4gQ",
-      "description": "The 333-88 vote renews Section 702 through June 17, 2027, under a Johnson-Democrat deal; Sen. Mike Lee vows to block it.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-17T05:25:08Z",
-      "sourceCount": "31 sources"
     },
     {
       "title": "CSIS chief says Toronto shootings bear Iran hallmarks",
@@ -1313,38 +1340,56 @@
       "topic": "top",
       "pubDate": "2026-12-08T14:06:19Z",
       "sourceCount": "78 sources"
-    },
-    {
-      "title": "Analysis traces fake Macron-Burnham transcript to Russia",
-      "url": "https://www.perplexity.ai/page/analysis-traces-fake-macron-bu-XOlxFtIySTiNU2T4Dfx1hA",
-      "description": "The Insider found Russian-style errors in the fake call transcript, which U.S. envoys raised in peace talks, the Kyiv Independent reports.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T03:39:09Z",
-      "sourceCount": "29 sources"
-    },
-    {
-      "title": "Watchdog finds Bessent, Lutnick, Noem broke Hatch Act",
-      "url": "https://www.perplexity.ai/page/watchdog-finds-bessent-lutnick-sxeq1CcDS2eQjJ61jXqLSw",
-      "description": "The Office of Special Counsel said the officials improperly campaigned against Zohran Mamdani, but any discipline is up to President Trump.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-09T23:30:28Z",
-      "sourceCount": "37 sources"
-    },
-    {
-      "title": "Zelensky urges US to stop 'balancing' and pressure Putin",
-      "url": "https://www.perplexity.ai/page/zelensky-urges-us-to-stop-bala-Nvl8qFLrTUmwjGMAyROk9g",
-      "description": "The Ukrainian leader also urged the incoming Democratic-majority Congress not to \"be afraid\" to back Kyiv as U.S.-brokered peace talks stall.",
-      "source": "Perplexity",
-      "topic": "top",
-      "pubDate": "2026-12-08T02:30:01Z",
-      "sourceCount": "65 sources"
     }
   ],
-  "cached_at": "2026-12-20T11:08:57Z",
+  "cached_at": "2026-12-21T02:34:33Z",
   "topics": {
     "top": [
+      {
+        "title": "Trump says election fraud report filed, kept classified",
+        "url": "https://www.perplexity.ai/page/trump-says-election-fraud-repo-t3iI_cfFROaUbSczzbfyqQ",
+        "description": "Trump called the report comprehensive and accurate but disclosed no findings, saying it will be declassified \"at the appropriate time.\"",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-20T20:07:30Z",
+        "sourceCount": "62 sources"
+      },
+      {
+        "title": "WSJ: Open-source AI tool Artex fuels hacks on banks",
+        "url": "https://www.perplexity.ai/page/wsj-open-source-ai-tool-artex-z0395TTxSKWtJ3AA2IXWwA",
+        "description": "A ThreatBook researcher built Artex to find network flaws, and it is now tied to hundreds of intrusions, The Wall Street Journal reports.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-20T18:02:33Z",
+        "sourceCount": "58 sources"
+      },
+      {
+        "title": "RFK Jr.'s health overhaul gains steam despite legal walls",
+        "url": "https://www.perplexity.ai/page/rfk-jr-s-health-overhaul-gains-.EwDRnTcTLaLTrjLL64yBg",
+        "description": "A Wall Street Journal analysis finds Kennedy's changes face court blocks and industry pushback, though officials say Stephen Miller is reviving momentum.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-20T18:02:13Z",
+        "sourceCount": "67 sources"
+      },
+      {
+        "title": "Senate sinks defense bill, ending 65-year NDAA streak",
+        "url": "https://www.perplexity.ai/page/senate-sinks-defense-bill-endi-9OUVwLbOTlOMwyUGk18b2w",
+        "description": "The 56-42 vote fell short of the 60 votes needed after Democrats pushed for limits on President Trump's military operations against Iran.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-20T18:01:46Z",
+        "sourceCount": "54 sources"
+      },
+      {
+        "title": "US intelligence blames Russia for Serbia factory blasts",
+        "url": "https://www.perplexity.ai/page/us-intelligence-blames-russia-y8Z9DvmMRP6g87KlITu7aQ",
+        "description": "The assessment ties Russia's military spy service to explosions that killed 16 people; Moscow denies involvement as Serbia seeks international investigators.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-20T11:28:44Z",
+        "sourceCount": "89 sources"
+      },
       {
         "title": "ICE readies arrests of Somali refugees after Rubio order",
         "url": "https://www.perplexity.ai/page/ice-readies-arrests-of-somali-wHVDHw4uQWWnULyZ4q8dyQ",
@@ -1634,42 +1679,6 @@
         "sourceCount": "53 sources"
       },
       {
-        "title": "US banks tie AI-fueled cyberattacks to China, WSJ reports",
-        "url": "https://www.perplexity.ai/page/us-banks-tie-ai-fueled-cyberat-7alG4Cy4QHS9wqXEYcyqtw",
-        "description": "Major lenders believe there is a high probability that China and other state actors are behind many attacks, some using the automated hacking tool Artex.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-18T00:43:39Z",
-        "sourceCount": "65 sources"
-      },
-      {
-        "title": "Arkansas Supreme Court suspends Chief Justice Karen Baker",
-        "url": "https://www.perplexity.ai/page/arkansas-supreme-court-suspend-9xP9uDBuT7O0BE4V_VNgzQ",
-        "description": "The 4-1 order cites her conduct around bar exam tampering probe; her son was among 82 attorneys whose scores were allegedly altered.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-18T00:24:22Z",
-        "sourceCount": "40 sources"
-      },
-      {
-        "title": "Araghchi says no serious talks underway with US",
-        "url": "https://www.perplexity.ai/page/araghchi-says-no-serious-talks-PVGnuE6NTX.U6DazNx6WeA",
-        "description": "Araghchi said messages are being exchanged, as maritime sources reported Iranian strikes on at least eight oil tankers in one day.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-17T20:22:57Z",
-        "sourceCount": "71 sources"
-      },
-      {
-        "title": "Romania foils Russian sabotage plots targeting air base",
-        "url": "https://www.perplexity.ai/page/romania-foils-russian-sabotage-oRflOHjiRt.sVCkMzkgnVg",
-        "description": "SRI and MApN say the plots also targeted explosives and drone makers and energy sites, using foreigners recruited on Telegram and paid in crypto.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-17T18:54:12Z",
-        "sourceCount": "59 sources"
-      },
-      {
         "title": "NYC Council passes first-in-nation Amazon delivery law",
         "url": "https://www.perplexity.ai/page/nyc-council-passes-first-in-na-9ec0qaJ9S4ScKm2Zxfj0Bg",
         "description": "The 41-8 vote restricts how Amazon uses third-party subcontractors, despite the company's warnings of up to $5 delivery surcharges and lawsuits.",
@@ -1695,6 +1704,33 @@
         "topic": "top",
         "pubDate": "2026-12-17T21:27:21Z",
         "sourceCount": "115 sources"
+      },
+      {
+        "title": "Araghchi says no serious talks underway with US",
+        "url": "https://www.perplexity.ai/page/araghchi-says-no-serious-talks-PVGnuE6NTX.U6DazNx6WeA",
+        "description": "Araghchi said messages are being exchanged, as maritime sources reported Iranian strikes on at least eight oil tankers in one day.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-17T20:22:57Z",
+        "sourceCount": "71 sources"
+      },
+      {
+        "title": "Romania foils Russian sabotage plots targeting air base",
+        "url": "https://www.perplexity.ai/page/romania-foils-russian-sabotage-oRflOHjiRt.sVCkMzkgnVg",
+        "description": "SRI and MApN say the plots also targeted explosives and drone makers and energy sites, using foreigners recruited on Telegram and paid in crypto.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-17T18:54:12Z",
+        "sourceCount": "59 sources"
+      },
+      {
+        "title": "Arkansas Supreme Court suspends Chief Justice Karen Baker",
+        "url": "https://www.perplexity.ai/page/arkansas-supreme-court-suspend-9xP9uDBuT7O0BE4V_VNgzQ",
+        "description": "The 4-1 order cites her conduct around bar exam tampering probe; her son was among 82 attorneys whose scores were allegedly altered.",
+        "source": "Perplexity",
+        "topic": "top",
+        "pubDate": "2026-12-18T00:24:22Z",
+        "sourceCount": "40 sources"
       },
       {
         "title": "France's parliament scraps 'conjugal duty' in marriage",
@@ -1751,13 +1787,13 @@
         "sourceCount": "45 sources"
       },
       {
-        "title": "House rejects defense bill a third time over Iran war",
-        "url": "https://www.perplexity.ai/page/house-rejects-defense-bill-a-t-ZJoMLcCNRtup9NoL3Z8jJA",
-        "description": "The 205-216 vote leaves Congress at risk of failing to pass the annual military policy bill for the first time since 1961.",
+        "title": "House passes six-month extension of US surveillance law",
+        "url": "https://www.perplexity.ai/page/house-passes-six-month-extensi-AOoFEZygS.WVVX8yCd_4gQ",
+        "description": "The 333-88 vote renews Section 702 through June 17, 2027, under a Johnson-Democrat deal; Sen. Mike Lee vows to block it.",
         "source": "Perplexity",
         "topic": "top",
-        "pubDate": "2026-12-17T11:07:07Z",
-        "sourceCount": "42 sources"
+        "pubDate": "2026-12-17T05:25:08Z",
+        "sourceCount": "31 sources"
       },
       {
         "title": "US says chip, Taiwan policy unchanged after Trump-Xi dinner",
@@ -1776,15 +1812,6 @@
         "topic": "top",
         "pubDate": "2026-12-17T01:06:55Z",
         "sourceCount": "39 sources"
-      },
-      {
-        "title": "House passes six-month extension of US surveillance law",
-        "url": "https://www.perplexity.ai/page/house-passes-six-month-extensi-AOoFEZygS.WVVX8yCd_4gQ",
-        "description": "The 333-88 vote renews Section 702 through June 17, 2027, under a Johnson-Democrat deal; Sen. Mike Lee vows to block it.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-17T05:25:08Z",
-        "sourceCount": "31 sources"
       },
       {
         "title": "CSIS chief says Toronto shootings bear Iran hallmarks",
@@ -2658,33 +2685,6 @@
         "topic": "top",
         "pubDate": "2026-12-08T14:06:19Z",
         "sourceCount": "78 sources"
-      },
-      {
-        "title": "Analysis traces fake Macron-Burnham transcript to Russia",
-        "url": "https://www.perplexity.ai/page/analysis-traces-fake-macron-bu-XOlxFtIySTiNU2T4Dfx1hA",
-        "description": "The Insider found Russian-style errors in the fake call transcript, which U.S. envoys raised in peace talks, the Kyiv Independent reports.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T03:39:09Z",
-        "sourceCount": "29 sources"
-      },
-      {
-        "title": "Watchdog finds Bessent, Lutnick, Noem broke Hatch Act",
-        "url": "https://www.perplexity.ai/page/watchdog-finds-bessent-lutnick-sxeq1CcDS2eQjJ61jXqLSw",
-        "description": "The Office of Special Counsel said the officials improperly campaigned against Zohran Mamdani, but any discipline is up to President Trump.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-09T23:30:28Z",
-        "sourceCount": "37 sources"
-      },
-      {
-        "title": "Zelensky urges US to stop 'balancing' and pressure Putin",
-        "url": "https://www.perplexity.ai/page/zelensky-urges-us-to-stop-bala-Nvl8qFLrTUmwjGMAyROk9g",
-        "description": "The Ukrainian leader also urged the incoming Democratic-majority Congress not to \"be afraid\" to back Kyiv as U.S.-brokered peace talks stall.",
-        "source": "Perplexity",
-        "topic": "top",
-        "pubDate": "2026-12-08T02:30:01Z",
-        "sourceCount": "65 sources"
       }
     ],
     "tech": [],
